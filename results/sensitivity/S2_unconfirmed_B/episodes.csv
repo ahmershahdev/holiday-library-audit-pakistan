@@ -1,0 +1,123 @@
+analysis,holiday,year,start_pkt,start_reason,start_version,end_version,end_pkt,days,outcome
+primary,Ashura,2007,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Ashura,2008,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Ashura,2009,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Ashura,2010,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2011,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2012,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Ashura,2013,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Ashura,2014,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2015,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2016,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2018,2023-01-31,first disagreeing release after notice,0.19,0.24,2023-05-01,90,fixed
+primary,Ashura,2019,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2020,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2021,2023-05-01,first disagreeing release after notice,0.24,0.105,2026-09-22,1240,censored
+primary,Ashura,2022,2023-01-31,first disagreeing release after notice,0.19,0.24,2023-05-01,90,fixed
+primary,Ashura,2023,2023-07-20,"notice public, latest release disagreed",0.29,0.105,2026-09-22,1160,censored
+primary,Ashura,2024,2024-07-09,"notice public, latest release disagreed",0.52,0.105,2026-09-22,805,censored
+primary,Ashura,2025,2025-07-01,"notice public, latest release disagreed",0.75,0.78,2025-08-05,35,fixed
+primary,Ashura,2026,2026-06-23,"notice public, latest release disagreed",0.99,0.105,2026-09-22,91,censored
+primary,Benazir Bhutto martyrdom day,2008,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2007,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2009,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2010,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2011,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2013,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2015,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid Milad-un-Nabi,2023,2023-09-21,"notice public, latest release disagreed",0.33,0.70,2025-04-07,564,fixed
+primary,Eid Milad-un-Nabi,2024,2024-09-06,"notice public, latest release disagreed",0.56,0.70,2025-04-07,213,fixed
+primary,Eid Milad-un-Nabi,2025,2025-09-02,"notice public, latest release disagreed",0.79,0.105,2026-09-22,385,censored
+primary,Eid Milad-un-Nabi,2026,2026-08-21,"notice public, latest release disagreed",0.103,0.105,2026-09-22,32,censored
+primary,Eid-ul-Azha,2008,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2009,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2011,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2012,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2013,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2017,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2018,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2019,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2021,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2022,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Azha,2023,2023-07-17,first disagreeing release after notice,0.29,0.105,2026-09-22,1163,censored
+primary,Eid-ul-Azha,2024,2024-06-11,"notice public, latest release disagreed",0.50,0.70,2025-04-07,300,fixed
+primary,Eid-ul-Azha,2025,2025-06-02,"notice public, latest release disagreed",0.73,0.105,2026-09-22,477,censored
+primary,Eid-ul-Azha,2026,2026-05-20,"notice public, latest release disagreed",0.97,0.105,2026-09-22,125,censored
+primary,Eid-ul-Fitr,2007,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2008,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2010,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2011,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2012,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2014,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2015,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2016,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2018,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2019,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2020,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2021,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2022,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Eid-ul-Fitr,2023,2023-04-13,"notice public, latest release disagreed",0.22,0.105,2026-09-22,1258,censored
+primary,Eid-ul-Fitr,2025,2025-03-19,"notice public, latest release disagreed",0.69,0.71,2025-04-22,34,fixed
+primary,Eid-ul-Fitr,2026,2026-03-15,"notice public, latest release disagreed",0.92,0.105,2026-09-22,191,censored
+primary,General Election,2008,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,General Election,2018,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,General Election,2024,2024-02-06,"notice public, latest release disagreed",0.41,0.105,2026-09-22,959,censored
+primary,Youm-e-Ishq-e-Rasool,2012,2023-01-31,first disagreeing release after notice,0.19,0.105,2026-09-22,1330,censored
+primary,Youm-e-Takbeer,2024,2024-05-27,"notice public, latest release disagreed",0.49,0.71,2025-04-22,330,fixed
+follow-up,Ashura,2007,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2008,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2009,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2010,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2011,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2012,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2013,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2014,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2015,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2016,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2019,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2020,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2021,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2023,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2024,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Ashura,2026,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Benazir Bhutto martyrdom day,2008,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2007,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2009,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2010,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2011,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2013,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2015,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2025,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid Milad-un-Nabi,2026,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2008,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2009,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2011,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2012,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2013,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2017,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2018,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2019,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2021,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2022,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2023,2026-10-06,first disagreeing release after notice,0.106,0.110,2026-12-02,57,censored
+follow-up,Eid-ul-Azha,2025,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Azha,2026,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2007,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2008,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2010,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2011,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2012,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2014,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2015,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2016,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2018,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2019,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2020,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2021,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2022,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2023,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Eid-ul-Fitr,2026,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,General Election,2008,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,General Election,2018,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,General Election,2024,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed
+follow-up,Youm-e-Ishq-e-Rasool,2012,2026-10-06,first disagreeing release after notice,0.106,0.107,2026-10-20,14,fixed

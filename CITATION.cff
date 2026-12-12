@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Pakistan Public Holidays 2007–2026: Official Notices and the Python holidays Library"
+type: dataset
+version: "1.0"
+date-released: 2026-12-12
+doi: 10.5281/zenodo.25132998
+license: CC-BY-4.0
+repository-code: "https://github.com/ahmershahdev/holiday-library-audit-pakistan"
+url: "https://doi.org/10.5281/zenodo.25132998"
+authors:
+  - family-names: Shah
+    given-names: Syed Ahmer
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0003-8008-8400"
+    email: hey@ahmershah.dev
+keywords:
+  - public holidays
+  - Pakistan
+  - open-source software
+  - data quality
+  - Python
+  - Islamic calendar
+  - reproducibility

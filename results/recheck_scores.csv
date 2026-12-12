@@ -1,0 +1,43 @@
+doc_id,record,holiday_first,holiday_second,dates_first,dates_second,dates_agree,issue_first,issue_second,issue_agree,class_first,class_second,class_agree,scope_second,notes_second
+D001,N004,Pakistan Day,Pakistan Day,2007-03-23,2007-03-23,True,2007-03-20,2007-03-20,True,A,A,True,national,None.
+D002,N021,Independence Day,Independence Day,2008-08-14,2008-08-14,True,2008-08-13,2008-08-13,True,A,A,True,national,None.
+D003,N028,Ashura,Ashura,2009-01-07;2009-01-08,2009-01-07;2009-01-08,True,2009-01-01,2009-01-01,True,A,A,True,national,None.
+D004,N030,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2009-03-10,2009-03-10,True,2009-03-06,2009-03-06,True,A,A,True,national,None.
+D005,N031,Pakistan Day,Pakistan Day,2009-03-23,2009-03-23,True,2009-03-18,2009-03-18,True,A,A,True,national,None.
+D006,N032,Labour Day,Labour Day,2009-05-01,2009-05-01,True,2009-04-27,2009-04-27,True,A,A,True,national,None.
+D007,N043,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2010-02-27,2010-02-27,True,2010-02-23,2010-02-23,True,A,A,True,national,None.
+D008,N052,Ashura,Ashura,2010-12-16;2010-12-17,2010-12-16;2010-12-17,True,2010-12-15,2010-12-15,True,A,A,True,national,None.
+D009,N058,Cricket semi-final half day,Pakistan-India semi-final cricket match,2011-03-30,2011-03-30,True,2011-03-30,2011-03-30,True,A,A,True,half day,Closure began at noon.
+D010,N077,Youm-e-Ishq-e-Rasool,Youm-e-Ishq-e-Rasool,2012-09-21,2012-09-21,True,2012-09-20,2012-09-20,True,A,A,True,national,None.
+D011,N089,Eid-ul-Fitr,Eid-ul-Fitr,2013-08-08;2013-08-09;2013-08-10,2013-08-08;2013-08-09;2013-08-10,True,2013-08-06,2013-08-06,True,A,A,True,national,None.
+D012,N090,Independence Day,Independence Day,2013-08-14,2013-08-14,True,2013-08-07,2013-08-07,True,A,A,True,national,None.
+D013,N093,Iqbal Day,Iqbal Day,2013-11-09,2013-11-09,True,2013-11-07,2013-11-07,True,A,A,True,national,The circular says Saturday was already a holiday.
+D014,N097,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2014-01-14,2014-01-14,True,2014-01-10,2014-01-10,True,A,A,True,national,None.
+D015,N099,Pakistan Day,Pakistan Day,2014-03-23,2014-03-23,True,2014-03-19,2014-03-19,True,A,A,True,national,None.
+D016,N102,Independence Day,Independence Day,2014-08-14,2014-08-14,True,2014-07-08,2014-07-08,True,A,A,True,national,None.
+D017,N109,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2015-01-04,2015-01-04,True,2015-01-02,2015-01-02,True,A,A,True,national,The circular says Sunday was already a holiday.
+D018,N111,Pakistan Day,Pakistan Day,2015-03-23,2015-03-23,True,2015-03-19,2015-03-19,True,A,A,True,national,None.
+D019,N119,Eid Milad-un-Nabi,Eid Milad-un-Nabi | Quaid-e-Azam Day/Christmas,2015-12-24;2015-12-25,2015-12-24;2015-12-25,True,2015-12-23,2015-12-23,True,A,A,True,national,The occasions are listed in the same order as the dates.
+D020,N123,Pakistan Day,Pakistan Day,2016-03-23,2016-03-23,True,2016-03-18,2016-03-18,True,A,A,True,national,None.
+D021,N142,Ashura,Ashura,2017-09-30;2017-10-01,2017-09-30;2017-10-01,True,2017-09-25,2017-09-25,True,B,B,True,national,The HTML page title says No. 24 of 2017. The circular heading says No. 26 of 2017.
+D022,N153,Independence Day,Independence Day,2018-08-14,2018-08-14,True,2018-08-08,2018-08-08,True,A,A,True,national,None.
+D023,N160,Pakistan Day,Pakistan Day,2019-03-23,2019-03-23,True,2019-03-20,2019-03-20,True,A,A,True,national,None.
+D024,N161,Labour Day,Labour Day,2019-05-01,2019-05-01,True,2019-04-29,2019-04-29,True,A,A,True,national,None.
+D025,N163,Eid-ul-Fitr,Eid-ul-Fitr,2019-06-04;2019-06-05;2019-06-06;2019-06-07,2019-06-04;2019-06-05;2019-06-06;2019-06-07,True,2019-05-29,2019-05-29,True,B,B,True,national,None.
+D026,N168,Quaid-e-Azam Day,Quaid-e-Azam Day and Christmas,2019-12-25,2019-12-25,True,2019-12-23,2019-12-23,True,A,A,True,national,None.
+D027,N179,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2020-10-30,2020-10-30,True,2020-10-27,2020-10-27,True,B,B,True,national,None.
+D028,N182,Kashmir Solidarity Day,Kashmir Solidarity Day,2021-02-05,2021-02-05,True,2021-02-02,2021-02-02,True,A,B,False,national,The circular attributes the one-minute silence to a Government of Pakistan announcement. It gives no declaring authority for the holiday.
+D029,N186,Eid-ul-Fitr,Eid-ul-Fitr,2021-05-10;2021-05-11;2021-05-12;2021-05-13;2021-05-14;2021-05-15,2021-05-10;2021-05-11;2021-05-12;2021-05-13;2021-05-14;2021-05-15,True,2021-05-04,2021-05-04,True,B,B,True,national,None.
+D030,N191,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2021-10-19,2021-10-19,True,2021-10-15,2021-10-15,True,B,B,True,national,None.
+D031,N194,Kashmir Solidarity Day,Kashmir Day,2022-02-05,2022-02-05,True,2022-02-03,2022-02-03,True,A,A,True,national,None.
+D032,N204,Iqbal Day,Allama Iqbal Day,2022-11-09,2022-11-09,True,2022-11-08,2022-11-08,True,B,B,True,national,None.
+D033,N212,Eid-ul-Azha,Eid-ul-Adha,2023-06-29;2023-06-30,2023-06-29;2023-06-30,True,2023-06-20,2023-06-20,True,B,B,True,national,None.
+D034,N215,Ashura,Ashura,2023-07-28;2023-07-29,2023-07-28;2023-07-29,True,2023-07-24,2023-07-24,True,B,B,True,national,None.
+D035,N217,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2023-09-29,2023-09-29,True,2023-09-22,2023-09-22,True,B,B,True,national,None.
+D036,N218,Iqbal Day,Allama Iqbal Day,2023-11-09,2023-11-09,True,2023-11-03,2023-11-03,True,A,A,True,national,None.
+D037,N221,Kashmir Solidarity Day,Kashmir Day,2024-02-05,2024-02-05,True,2024-01-31,2024-01-31,True,A,A,True,national,None.
+D038,N228,Youm-e-Takbeer,Youm-e-Takbeer,2024-05-28,2024-05-28,True,2024-05-27,2024-05-27,True,A,A,True,national,None.
+D039,N235,Quaid-e-Azam Day,Quaid-e-Azam Day and Christmas,2024-12-25,2024-12-25,True,2024-12-20,2024-12-20,True,A,A,True,national,None.
+D040,N246,Ashura,Ashura,2025-07-05;2025-07-06,2025-07-05;2025-07-06,True,2025-07-01,2025-07-01,True,A,A,True,national,None.
+D041,N259,Eid-ul-Azha,Eid-ul-Adha,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,True,2026-05-22,2026-05-22,True,B,B,True,national,Source URL recorded from the local HTML canonical link.
+D042,N263,Independence Day,Independence Day,2026-08-14,2026-08-14,True,2026-08-10,2026-08-10,True,A,A,True,national,None.

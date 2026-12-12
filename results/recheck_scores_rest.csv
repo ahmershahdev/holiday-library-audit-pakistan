@@ -1,0 +1,167 @@
+doc_id,record,holiday_first,holiday_second,dates_first,dates_second,dates_agree,issue_first,issue_second,issue_agree,class_first,class_second,class_agree,scope_second,notes_second
+D001,N001,Eid-ul-Azha,Eid-ul-Azha,2007-01-01;2007-01-02,2007-01-01;2007-01-02,True,2006-12-26,2006-12-26,True,A,A,True,national,None
+D002,N002,Ashura,Ashura,2007-01-29;2007-01-30,2007-01-29;2007-01-30,True,2007-01-26,2007-01-26,True,A,A,True,national,None
+D003,N003,Kashmir Solidarity Day,Kashmir Day,2007-02-05,2007-02-05,True,2007-02-02,2007-02-02,True,A,A,True,national,None
+D004,N005,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2007-04-01,2007-04-01,True,2007-03-31,2007-03-31,True,A,A,True,national,None
+D005,N006,Labour Day,Labour Day,2007-05-01,2007-05-01,True,2007-04-28,2007-04-28,True,A,A,True,national,None
+D006,N008,Independence Day,Independence Day,2007-08-14,2007-08-14,True,2007-08-08,2007-08-08,True,A,A,True,national,None
+D007,N010,Eid-ul-Fitr,Eid-ul-Fitr,2007-10-13;2007-10-14;2007-10-15;2007-10-16,2007-10-13;2007-10-14;2007-10-15;2007-10-16,True,2007-10-10,2007-10-10,True,A,A,True,national,None
+D008,N011,Iqbal Day,Iqbal Day,2007-11-09,2007-11-09,True,2007-11-07,2007-11-07,True,A,A,True,national,None
+D009,N012,Eid-ul-Azha,Eid-ul-Azha,2007-12-20;2007-12-21;2007-12-22,2007-12-20;2007-12-21;2007-12-22,True,2007-12-17,2007-12-17,True,A,A,True,national,None
+D010,N013,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2007-12-25,2007-12-25,True,2007-12-18,2007-12-18,True,A,A,True,national,None
+D011,N015,Ashura,Ashura,2008-01-19;2008-01-20,2008-01-19;2008-01-20,True,2008-01-16,2008-01-16,True,A,A,True,national,None
+D012,N016,Kashmir Solidarity Day,Kashmir Solidarity Day,2008-02-05,2008-02-05,True,2008-02-01,2008-02-01,True,A,A,True,national,None
+D013,N017,General Election,General Election,2008-02-18,2008-02-18,True,2008-02-14,2008-02-14,True,A,A,True,national,None
+D014,N018,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2008-03-21,2008-03-21,True,2008-03-19,2008-03-19,True,A,A,True,national,None
+D015,N019,Labour Day,Labour Day,2008-05-01,2008-05-01,True,2008-04-28,2008-04-28,True,A,A,True,national,None
+D016,N023,Eid-ul-Fitr,Eid-ul-Fitr,2008-10-01;2008-10-02;2008-10-03,2008-10-01;2008-10-02;2008-10-03,True,2008-09-26,2008-09-26,True,A,A,True,national,None
+D017,N024,Eid-ul-Azha,Eid-ul-Azha,2008-12-08;2008-12-09;2008-12-10,2008-12-08;2008-12-09;2008-12-10,True,2008-12-04,2008-12-04,True,A,A,True,national,None
+D018,N025,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2008-12-25,2008-12-25,True,2008-12-20,2008-12-20,True,A,A,True,national,None
+D019,N026,Benazir Bhutto martyrdom day,Benazir Bhutto death anniversary,2008-12-27,2008-12-27,True,2008-12-24,2008-12-24,True,A,A,True,national,None
+D020,N029,Kashmir Solidarity Day,Kashmir Solidarity Day,2009-02-05,2009-02-05,True,2009-01-28,2009-01-28,True,A,A,True,national,None
+D021,N034,Independence Day,Independence Day,2009-08-14,2009-08-14,True,2009-08-10,2009-08-10,True,A,A,True,national,None
+D022,N036,Eid-ul-Fitr,Eid-ul-Fitr,2009-09-21;2009-09-22;2009-09-23,2009-09-21;2009-09-22;2009-09-23,True,2009-09-17,2009-09-17,True,A,A,True,national,None
+D023,N037,Iqbal Day,Iqbal Day,2009-11-09,2009-11-09,True,2009-11-06,2009-11-06,True,A,A,True,national,None
+D024,N038,Eid-ul-Azha,Eid-ul-Azha,2009-11-27;2009-11-28;2009-11-29;2009-11-30,2009-11-27;2009-11-28;2009-11-29;2009-11-30,True,2009-11-24,2009-11-24,True,A,A,True,national,None
+D025,N039,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2009-12-25,2009-12-25,True,2009-12-22,2009-12-22,True,A,A,True,national,None
+D026,N040,Ashura,Ashura,2009-12-27;2009-12-28,2009-12-27;2009-12-28,True,2009-12-24,2009-12-24,True,A,A,True,national,None
+D027,N042,Kashmir Solidarity Day,Kashmir Solidarity Day,2010-02-05,2010-02-05,True,2010-02-01,2010-02-01,True,A,A,True,national,None
+D028,N044,Pakistan Day,Pakistan Day,2010-03-23,2010-03-23,True,2010-03-18,2010-03-18,True,A,A,True,national,None
+D029,N045,Labour Day,Labour Day,2010-05-01,2010-05-01,True,2010-04-30,2010-04-30,True,A,A,True,national,None
+D030,N048,Independence Day,Independence Day,2010-08-14,2010-08-14,True,2010-08-11,2010-08-11,True,A,A,True,national,None
+D031,N049,Eid-ul-Fitr,Eid-ul-Fitr,2010-09-10;2010-09-11;2010-09-12;2010-09-13,2010-09-10;2010-09-11;2010-09-12;2010-09-13,True,2010-09-06,2010-09-06,True,A,A,True,national,None
+D032,N050,Iqbal Day,Iqbal Day,2010-11-09,2010-11-09,True,2010-11-04,2010-11-04,True,A,A,True,national,None
+D033,N051,Eid-ul-Azha,Eid-ul-Azha,2010-11-17;2010-11-18;2010-11-19,2010-11-17;2010-11-18;2010-11-19,True,2010-11-15,2010-11-15,True,A,A,True,national,None
+D034,N053,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2010-12-25,2010-12-25,True,2010-12-22,2010-12-22,True,A,A,True,national,None
+D035,N055,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2011-02-16,2011-02-16,True,2011-02-11,2011-02-11,True,A,A,True,national,None
+D036,N056,Kashmir Solidarity Day,Kashmir Day,2011-02-05,2011-02-05,True,2011-02-11,2011-02-11,True,A,A,True,national,The printed issue date is later than the holiday date.
+D037,N057,Pakistan Day,Pakistan Day,2011-03-23,2011-03-23,True,2011-03-22,2011-03-22,True,A,A,True,national,None
+D038,N059,Labour Day,Labour Day,2011-05-01,2011-05-01,True,2011-04-30,2011-04-30,True,A,A,True,national,None
+D039,N062,Independence Day,Independence Day,2011-08-14,2011-08-14,True,2011-08-11,2011-08-11,True,A,A,True,national,None
+D040,N063,Eid-ul-Fitr,Eid-ul-Fitr,2011-08-31;2011-09-01;2011-09-02;2011-09-03,2011-08-31;2011-09-01;2011-09-02;2011-09-03,True,2011-08-25,2011-08-25,True,A,A,True,national,None
+D041,N064,Eid-ul-Azha,Eid-ul-Azha,2011-11-07;2011-11-08,2011-11-07;2011-11-08,True,2011-11-02,2011-11-02,True,A,A,True,national,None
+D042,N065,Iqbal Day,Iqbal Day,2011-11-09,2011-11-09,True,2011-11-02,2011-11-02,True,A,A,True,national,None
+D043,N066,Ashura,Ashura,2011-12-05;2011-12-06,2011-12-05;2011-12-06,True,2011-12-01,2011-12-01,True,A,A,True,national,None
+D044,N067,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2011-12-25,2011-12-25,True,2011-12-21,2011-12-21,True,A,A,True,national,None
+D045,N069,Eid Milad-un-Nabi,Eid Milad-un-Nabi and Kashmir Day,2012-02-05,2012-02-05,True,2012-02-03,2012-02-03,True,A,A,True,national,None
+D046,N070,Kashmir Solidarity Day,Eid Milad-un-Nabi and Kashmir Day,2012-02-05,2012-02-05,True,2012-02-03,2012-02-03,True,A,A,True,national,None
+D047,N071,Pakistan Day,Pakistan Day,2012-03-23,2012-03-23,True,2012-03-20,2012-03-20,True,A,A,True,national,None
+D048,N072,Labour Day,Labour Day,2012-05-01,2012-05-01,True,2012-04-26,2012-04-26,True,A,A,True,national,None
+D049,N075,Independence Day,Independence Day,2012-08-14,2012-08-14,True,2012-08-09,2012-08-09,True,A,A,True,national,None
+D050,N076,Eid-ul-Fitr,Eid-ul-Fitr,2012-08-20;2012-08-21;2012-08-22,2012-08-20;2012-08-21;2012-08-22,True,2012-08-13,2012-08-13,True,A,A,True,national,None
+D051,N078,Eid-ul-Azha,Eid-ul-Azha,2012-10-26;2012-10-27;2012-10-28;2012-10-29,2012-10-26;2012-10-27;2012-10-28;2012-10-29,True,2012-10-19,2012-10-19,True,A,A,True,national,None
+D052,N079,Iqbal Day,Iqbal Day,2012-11-09,2012-11-09,True,2012-11-05,2012-11-05,True,A,A,True,national,None
+D053,N080,Ashura,Ashura,2012-11-24;2012-11-25,2012-11-24;2012-11-25,True,2012-11-23,2012-11-23,True,A,A,True,national,None
+D054,N081,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2012-12-25,2012-12-25,True,2012-12-21,2012-12-21,True,A,A,True,national,None
+D055,N083,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2013-01-25,2013-01-25,True,2013-01-24,2013-01-24,True,A,A,True,national,None
+D056,N084,Kashmir Solidarity Day,Kashmir Day,2013-02-05,2013-02-05,True,2013-02-01,2013-02-01,True,A,A,True,national,None
+D057,N085,Pakistan Day,Pakistan Day,2013-03-23,2013-03-23,True,2013-03-21,2013-03-21,True,B,B,True,national,None
+D058,N086,Labour Day,Labour Day,2013-05-01,2013-05-01,True,2013-04-29,2013-04-29,True,A,A,True,national,None
+D059,N091,Eid-ul-Azha,Eid-ul-Azha,2013-10-15;2013-10-16;2013-10-17,2013-10-15;2013-10-16;2013-10-17,True,2013-10-10,2013-10-10,True,A,A,True,national,None
+D060,N092,Eid-ul-Azha,Eid-ul-Azha,2013-10-18,2013-10-18,True,2013-10-14,2013-10-14,True,A,B,False,national,Supplemental notice adds October 18.
+D061,N094,Ashura,Ashura,2013-11-14;2013-11-15,2013-11-14;2013-11-15,True,2013-11-13,2013-11-13,True,A,A,True,national,None
+D062,N095,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2013-12-25,2013-12-25,True,2013-12-20,2013-12-20,True,A,A,True,national,None
+D063,N098,Kashmir Solidarity Day,Kashmir Day,2014-02-05,2014-02-05,True,2014-01-30,2014-01-30,True,A,A,True,national,None
+D064,N100,Labour Day,Labour Day,2014-05-01,2014-05-01,True,2014-04-25,2014-04-25,True,A,A,True,national,None
+D065,N103,Eid-ul-Fitr,Eid-ul-Fitr,2014-07-29;2014-07-30;2014-07-31;2014-08-01,2014-07-29;2014-07-30;2014-07-31;2014-08-01,True,2014-07-21,2014-07-21,True,A,A,True,national,None
+D066,N104,Eid-ul-Azha,Eid-ul-Azha,2014-10-06;2014-10-07;2014-10-08,2014-10-06;2014-10-07;2014-10-08,True,2014-10-01,2014-10-01,True,A,A,True,national,None
+D067,N105,Ashura,Ashura,2014-11-03;2014-11-04,2014-11-03;2014-11-04,True,2014-10-31,2014-10-31,True,A,A,True,national,None
+D068,N106,Iqbal Day,Iqbal Day,2014-11-09,2014-11-09,True,2014-11-07,2014-11-07,True,A,A,True,national,None
+D069,N107,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2014-12-25,2014-12-25,True,2014-12-23,2014-12-23,True,A,A,True,national,None
+D070,N110,Kashmir Solidarity Day,Kashmir Day,2015-02-05,2015-02-05,True,2015-02-03,2015-02-03,True,A,A,True,national,None
+D071,N112,Labour Day,Labour Day,2015-05-01,2015-05-01,True,2015-04-28,2015-04-28,True,A,A,True,national,None
+D072,N115,Eid-ul-Fitr,Eid-ul-Fitr,2015-07-17;2015-07-18;2015-07-19;2015-07-20;2015-07-21,2015-07-17;2015-07-18;2015-07-19;2015-07-20;2015-07-21,True,2015-07-13,2015-07-13,True,A,A,True,national,None
+D073,N116,Independence Day,Independence Day,2015-08-14,2015-08-14,True,2015-08-11,2015-08-11,True,A,A,True,national,None
+D074,N117,Eid-ul-Azha,Eid-ul-Azha,2015-09-24;2015-09-25;2015-09-26,2015-09-24;2015-09-25;2015-09-26,True,2015-09-18,2015-09-18,True,B,B,True,national,None
+D075,N118,Ashura,Ashura,2015-10-23;2015-10-24,2015-10-23;2015-10-24,True,2015-10-22,2015-10-22,True,B,B,True,national,None
+D076,N120,Quaid-e-Azam Day,Eid Milad-un-Nabi | Quaid-e-Azam Day/Christmas,2015-12-24;2015-12-25,2015-12-24;2015-12-25,True,2015-12-23,2015-12-23,True,A,A,True,national,The HTML title gives No. 33 of 2015.
+D077,N122,Kashmir Solidarity Day,Kashmir Day,2016-02-05,2016-02-05,True,2016-02-03,2016-02-03,True,A,A,True,national,None
+D078,N124,Labour Day,Labour Day,2016-05-01,2016-05-01,True,2016-04-28,2016-04-28,True,A,A,True,national,None
+D079,N127,Eid-ul-Fitr,Eid-ul-Fitr,2016-07-05;2016-07-06;2016-07-07;2016-07-08,2016-07-05;2016-07-06;2016-07-07;2016-07-08,True,2016-06-30,2016-06-30,True,B,B,True,national,None
+D080,N128,Independence Day,Independence Day,2016-08-14,2016-08-14,True,2016-08-12,2016-08-12,True,A,A,True,national,None
+D081,N129,Eid-ul-Azha,Eid-ul-Azha,2016-09-12;2016-09-13;2016-09-14,2016-09-12;2016-09-13;2016-09-14,True,2016-09-08,2016-09-08,True,B,B,True,national,None
+D082,N130,Ashura,Ashura,2016-10-11;2016-10-12,2016-10-11;2016-10-12,True,2016-10-10,2016-10-10,True,B,B,True,national,None
+D083,N131,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2016-12-12,2016-12-12,True,2016-12-09,2016-12-09,True,B,B,True,national,None
+D084,N132,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2016-12-25,2016-12-25,True,2016-12-22,2016-12-22,True,A,A,True,national,None
+D085,N134,Kashmir Solidarity Day,Kashmir Solidarity Day,2017-02-05,2017-02-05,True,2017-02-03,2017-02-03,True,A,A,True,national,None
+D086,N135,Pakistan Day,Pakistan Day,2017-03-23,2017-03-23,True,2017-03-21,2017-03-21,True,A,A,True,national,None
+D087,N136,Labour Day,Labour Day,2017-05-01,2017-05-01,True,2017-04-27,2017-04-27,True,A,A,True,national,None
+D088,N138,Eid-ul-Fitr,Eid-ul-Fitr,2017-06-26;2017-06-27;2017-06-28,2017-06-26;2017-06-27;2017-06-28,True,2017-06-12,2017-06-12,True,B,B,True,national,None
+D089,N140,Independence Day,Independence Day,2017-08-14,2017-08-14,True,2017-08-09,2017-08-09,True,A,A,True,national,None
+D090,N141,Eid-ul-Azha,Eid-ul-Adha,2017-09-01;2017-09-02;2017-09-03;2017-09-04,2017-09-01;2017-09-02;2017-09-03;2017-09-04,True,2017-08-25,2017-08-25,True,B,B,True,national,The HTML title gives No. 24 of 2017.
+D091,N143,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2017-12-01,2017-12-01,True,2017-11-23,2017-11-23,True,B,B,True,national,None
+D092,N144,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2017-12-25,2017-12-25,True,2017-12-19,2017-12-19,True,A,A,True,national,None
+D093,N146,Kashmir Solidarity Day,Kashmir Solidarity Day,2018-02-05,2018-02-05,True,2018-01-30,2018-01-30,True,A,A,True,national,None
+D094,N147,Pakistan Day,Pakistan Day,2018-03-23,2018-03-23,True,2018-03-19,2018-03-19,True,A,A,True,national,None
+D095,N148,Labour Day,Labour Day,2018-05-01,2018-05-01,True,2018-04-25,2018-04-25,True,A,A,True,national,None
+D096,N150,Eid-ul-Fitr,Eid-ul-Fitr,2018-06-15;2018-06-16;2018-06-17;2018-06-18,2018-06-15;2018-06-16;2018-06-17;2018-06-18,True,2018-06-11,2018-06-11,True,B,B,True,national,None
+D097,N152,General Election,General Election,2018-07-25,2018-07-25,True,2018-07-23,2018-07-23,True,A,A,True,national,The HTML title gives No. 09 of 2018.
+D098,N154,Eid-ul-Azha,Eid-ul-Adha,2018-08-21;2018-08-22;2018-08-23,2018-08-21;2018-08-22;2018-08-23,True,2018-08-16,2018-08-16,True,B,B,True,national,The HTML title gives No. 09 of 2018.
+D099,N155,Ashura,Ashura,2018-09-20;2018-09-21,2018-09-20;2018-09-21,True,2018-09-18,2018-09-18,True,B,B,True,national,None
+D100,N156,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2018-11-21,2018-11-21,True,2018-11-20,2018-11-20,True,B,B,True,national,None
+D101,N157,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2018-12-25,2018-12-25,True,2018-12-21,2018-12-21,True,A,A,True,national,None
+D102,N159,Kashmir Solidarity Day,Kashmir Solidarity Day,2019-02-05,2019-02-05,True,2019-01-31,2019-01-31,True,A,A,True,national,None
+D103,N165,Eid-ul-Azha,Eid-ul-Adha,2019-08-12;2019-08-13;2019-08-14;2019-08-15,2019-08-12;2019-08-13;2019-08-14;2019-08-15,True,2019-08-05,2019-08-05,True,B,B,True,national,The HTML title gives No. 06 of 2018. August 17 is a working day.
+D104,N166,Ashura,Ashura,2019-09-09;2019-09-10,2019-09-09;2019-09-10,True,2019-09-05,2019-09-05,True,B,B,True,national,The HTML title gives No. 06 of 2018.
+D105,N167,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2019-11-10,2019-11-10,True,2019-11-08,2019-11-08,True,B,B,True,national,None
+D106,N170,Kashmir Solidarity Day,Kashmir Day,2020-02-05,2020-02-05,True,2020-02-04,2020-02-04,True,A,A,True,national,None
+D107,N171,Pakistan Day,Pakistan Day,2020-03-23,2020-03-23,True,2020-03-19,2020-03-19,True,A,A,True,national,None
+D108,N173,Labour Day,Labour Day,2020-05-01,2020-05-01,True,2020-04-28,2020-04-28,True,A,A,True,national,None
+D109,N174,Eid-ul-Fitr,Eid-ul-Fitr,2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27,2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27,True,2020-05-20,2020-05-20,True,B,B,True,national,The HTML title gives No. 06 of 2018.
+D110,N175,Eid-ul-Azha,Eid-ul-Adha,2020-07-31;2020-08-01;2020-08-02,2020-07-31;2020-08-01;2020-08-02,True,2020-07-27,2020-07-27,True,B,B,True,national,None
+D111,N177,Independence Day,Independence Day,2020-08-14,2020-08-14,True,2020-08-11,2020-08-11,True,A,A,True,national,None
+D112,N178,Ashura,Ashura,2020-08-29;2020-08-30,2020-08-29;2020-08-30,True,2020-08-26,2020-08-26,True,B,B,True,national,The HTML title gives No. 06 of 2018.
+D113,N180,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2020-12-25,2020-12-25,True,2020-12-22,2020-12-22,True,A,A,True,national,None
+D114,N183,Pakistan Day,Pakistan Day,2021-03-23,2021-03-23,True,2021-03-17,2021-03-17,True,A,A,True,national,None
+D115,N185,Labour Day,Labour Day,2021-05-01,2021-05-01,True,2021-04-27,2021-04-27,True,A,A,True,national,None
+D116,N188,Eid-ul-Azha,Eid-ul-Adha,2021-07-20;2021-07-21;2021-07-22,2021-07-20;2021-07-21;2021-07-22,True,2021-07-15,2021-07-15,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D117,N189,Independence Day,Independence Day,2021-08-14,2021-08-14,True,2021-08-10,2021-08-10,True,A,A,True,national,None
+D118,N190,Ashura,Ashura,2021-08-18;2021-08-19,2021-08-18;2021-08-19,True,2021-08-16,2021-08-16,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D119,N192,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2021-12-25,2021-12-25,True,2021-12-22,2021-12-22,True,A,A,True,national,None
+D120,N195,Pakistan Day,Pakistan Day,2022-03-23,2022-03-23,True,2022-03-16,2022-03-16,True,A,A,True,national,None
+D121,N197,Labour Day,Labour Day,2022-05-01,2022-05-01,True,2022-04-26,2022-04-26,True,A,A,True,national,None
+D122,N198,Eid-ul-Fitr,Eid-ul-Fitr,2022-05-02;2022-05-03;2022-05-04;2022-05-05,2022-05-02;2022-05-03;2022-05-04;2022-05-05,True,2022-04-27,2022-04-27,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D123,N200,Eid-ul-Azha,Eid-ul-Adha,2022-07-08;2022-07-09;2022-07-10;2022-07-11;2022-07-12,2022-07-08;2022-07-09;2022-07-10;2022-07-11;2022-07-12,True,2022-07-04,2022-07-04,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D124,N201,Ashura,Ashura,2022-08-08;2022-08-09,2022-08-08;2022-08-09,True,2022-08-03,2022-08-03,True,B,B,True,national,None
+D125,N202,Independence Day,Independence Day,2022-08-14,2022-08-14,True,2022-08-12,2022-08-12,True,A,A,True,national,None
+D126,N203,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2022-10-09,2022-10-09,True,2022-10-05,2022-10-05,True,B,B,True,national,None
+D127,N205,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2022-12-25,2022-12-25,True,2022-12-21,2022-12-21,True,A,A,True,national,None
+D128,N207,Kashmir Solidarity Day,Kashmir Day,2023-02-05,2023-02-05,True,2023-02-02,2023-02-02,True,A,A,True,national,None
+D129,N208,Pakistan Day,Pakistan Day,2023-03-23,2023-03-23,True,2023-03-20,2023-03-20,True,A,A,True,national,None
+D130,N210,Eid-ul-Fitr,Eid-ul-Fitr,2023-04-21;2023-04-22;2023-04-23;2023-04-24;2023-04-25,2023-04-21;2023-04-22;2023-04-23;2023-04-24;2023-04-25,True,2023-04-14,2023-04-14,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D131,N211,Labour Day,Labour Day,2023-05-01,2023-05-01,True,2023-04-26,2023-04-26,True,A,A,True,national,None
+D132,N214,Eid-ul-Azha,Eid-ul-Adha,2023-06-28;2023-06-29;2023-06-30,2023-06-28;2023-06-29;2023-06-30,True,2023-06-23,2023-06-23,True,A,A,True,national,The HTML title gives No. 23 of 2018. The circular supersedes No. 11 of 2023 and lists Government Notification No. 10-02/2023-Min-II as an enclosure.
+D133,N216,Independence Day,Independence Day,2023-08-14,2023-08-14,True,2023-08-07,2023-08-07,True,A,A,True,national,None
+D134,N219,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2023-12-25,2023-12-25,True,2023-12-20,2023-12-20,True,A,A,True,national,None
+D135,N222,General Election,General Election,2024-02-08,2024-02-08,True,2024-02-06,2024-02-06,True,A,A,True,national,The HTML title gives No. 23 of 2018.
+D136,N224,Pakistan Day,Pakistan Day,2024-03-23,2024-03-23,True,2024-03-22,2024-03-22,True,A,A,True,national,None
+D137,N225,Eid-ul-Fitr,Eid-ul-Fitr,2024-04-10;2024-04-11;2024-04-12,2024-04-10;2024-04-11;2024-04-12,True,2024-04-04,2024-04-04,True,B,B,True,national,None
+D138,N226,Labour Day,Labour Day,2024-05-01,2024-05-01,True,2024-04-29,2024-04-29,True,A,A,True,national,None
+D139,N227,Youm-e-Takbeer,Youm-e-Takbeer,2024-05-28,2024-05-28,True,2024-05-27,2024-05-27,True,F,F,True,national,None
+D140,N230,Ashura,Ashura,2024-07-16;2024-07-17,2024-07-16;2024-07-17,True,2024-07-10,2024-07-10,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D141,N231,Eid-ul-Azha,Eid-ul-Adha,2024-06-17;2024-06-18;2024-06-19,2024-06-17;2024-06-18;2024-06-19,True,2024-07-12,2024-07-12,True,B,B,True,national,The printed issue date is later than the holiday dates.
+D142,N232,Independence Day,Independence Day,2024-08-14,2024-08-14,True,2024-08-08,2024-08-08,True,A,A,True,national,None
+D143,N233,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2024-09-17,2024-09-17,True,2024-09-13,2024-09-13,True,B,B,True,national,None
+D144,N234,Iqbal Day,Allama Iqbal Day,2024-11-09,2024-11-09,True,2024-11-06,2024-11-06,True,A,A,True,national,None
+D145,N237,Kashmir Solidarity Day,Kashmir Day,2025-02-05,2025-02-05,True,2025-02-04,2025-02-04,True,A,A,True,national,None
+D146,N239,Pakistan Day,Pakistan Day,2025-03-23,2025-03-23,True,2025-03-20,2025-03-20,True,A,A,True,national,None
+D147,N240,Eid-ul-Fitr,Eid-ul-Fitr,2025-03-31;2025-04-01;2025-04-02,2025-03-31;2025-04-01;2025-04-02,True,2025-03-21,2025-03-21,True,B,B,True,national,None
+D148,N241,Labour Day,Labour Day,2025-05-01,2025-05-01,True,2025-04-29,2025-04-29,True,A,A,True,national,None
+D149,N242,Youm-e-Takbeer,Youm-e-Takbeer,2025-05-28,2025-05-28,True,2025-05-23,2025-05-23,True,A,A,True,national,None
+D150,N243,Eid-ul-Azha,Eid-ul-Azha,2025-06-06;2025-06-07;2025-06-08;2025-06-09,2025-06-06;2025-06-07;2025-06-08;2025-06-09,True,2025-06-02,2025-06-02,True,F,F,True,five- and six-day workweek offices,None
+D151,N244,Eid-ul-Azha,Eid-ul-Adha,2025-06-06;2025-06-07;2025-06-08;2025-06-09,2025-06-06;2025-06-07;2025-06-08;2025-06-09,True,2025-06-03,2025-06-03,True,B,B,True,national,None
+D152,N247,Independence Day,Independence Day,2025-08-14,2025-08-14,True,2025-08-11,2025-08-11,True,A,A,True,national,None
+D153,N248,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2025-09-06,2025-09-06,True,2025-09-05,2025-09-05,True,B,B,True,national,None
+D154,N249,Iqbal Day,Allama Iqbal Day,2025-11-09,2025-11-09,True,2025-11-07,2025-11-07,True,A,A,True,national,None
+D155,N250,Quaid-e-Azam Day,Quaid-e-Azam Day/Christmas,2025-12-25,2025-12-25,True,2025-12-22,2025-12-22,True,A,A,True,national,None
+D156,N252,Kashmir Solidarity Day,Kashmir Day,2026-02-05,2026-02-05,True,2026-02-03,2026-02-03,True,A,A,True,national,None
+D157,N254,Eid-ul-Fitr,Eid-ul-Fitr,2026-03-20;2026-03-21,2026-03-20;2026-03-21,True,2026-03-16,2026-03-16,True,B,B,True,national,The HTML title gives No. 23 of 2018.
+D158,N255,Pakistan Day,Pakistan Day,2026-03-23,2026-03-23,True,2026-03-16,2026-03-16,True,A,A,True,national,None
+D159,N256,Labour Day,Labour Day,2026-05-01,2026-05-01,True,2026-04-28,2026-04-28,True,A,A,True,national,None
+D160,N257,Eid-ul-Azha,Eid-ul-Azha,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,True,2026-05-20,2026-05-20,True,F,F,True,national,None
+D161,N258,Eid-ul-Azha,Eid-ul-Azha,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,True,2026-05-20,2026-05-20,True,F,F,True,national,None
+D162,N260,Ashura,Ashura,2026-06-25;2026-06-26,2026-06-25;2026-06-26,True,2026-06-23,2026-06-23,True,A,A,True,national,None
+D163,N261,Ashura,Ashura,2026-06-25;2026-06-26,2026-06-25;2026-06-26,True,2026-06-23,2026-06-23,True,A,A,True,national,None
+D164,N264,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2026-08-26,2026-08-26,True,2026-08-24,2026-08-24,True,B,B,True,national,None
+D165,N265,Eid Milad-un-Nabi,Eid Milad-un-Nabi,2026-08-26,2026-08-26,True,2026-08-25,2026-08-25,True,B,B,True,national,None
+D166,N266,Iqbal Day,Allama Iqbal Day,2026-11-09,2026-11-09,True,2026-11-03,2026-11-03,True,A,A,True,national,None
