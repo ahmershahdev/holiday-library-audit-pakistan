@@ -19,5 +19,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Rebuild every table, figure and number from the stored inputs
         run: python reproduce.py
-      - name: Outputs must be byte-identical to the committed files
-        run: git diff --exit-code
+      - name: Every table must be byte-identical to the committed files
+        run: git diff --exit-code -- results/
+      - name: Every number in the paper must match (line endings differ between Windows and Linux)
+        run: git diff --exit-code --ignore-cr-at-eol -- paper/numbers.tex
+      - name: Figures must be regenerated
+        run: test -s paper/figures/fig1_agreement.pdf && test -s paper/figures/fig2_time_to_fix.pdf

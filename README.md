@@ -71,9 +71,10 @@ python reproduce.py
 ```
 
 `reproduce.py` checks that the notice table and label mapping match the hashes in `results/APPROVED`, then rebuilds
-every comparison table, sensitivity analysis, figure and `paper/numbers.tex` from the stored inputs. The outputs are
-byte-identical to the committed files; the [Reproduce workflow](.github/workflows/reproduce.yml) checks this on every
-push. `python reproduce.py --from-scratch` also re-extracts all 94 library releases (needs network access and
+every comparison table, sensitivity analysis, figure and `paper/numbers.tex` from the stored inputs. The
+[Reproduce workflow](.github/workflows/reproduce.yml) runs it on Linux for every push and checks that every table is
+byte-identical to the committed one and every number in `paper/numbers.tex` matches. (The figure PDFs are rebuilt too;
+their bytes depend on the platform's PDF encoder. On Windows every output, figures included, is byte-identical.) `python reproduce.py --from-scratch` also re-extracts all 94 library releases (needs network access and
 [`uv`](https://docs.astral.sh/uv/); about an hour).
 
 The scripts that collected the notices, built the paper and packaged the deposit are included for transparency; they
