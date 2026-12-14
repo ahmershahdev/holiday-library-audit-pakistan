@@ -1,5 +1,6 @@
-e70998f27ebd20f00df72d3322487d1320660e138970c52a708938b7bdc99534  notice_dates.csv
+80b36952311f4b4248f9945cd1490887a02e9b99901bb3726a0ba3def17d7127  notice_dates.csv
 2f127535d245263b46e0139a77afaed69a420bdbdcbe9e8071bca1eb126388a4  label_map.csv
 Approved 2026-12-12 under protocol v1 (frozen before any comparison).
-Amended 2026-12-12 after review: N258 class A -> cabinet (federal notice, as the other Cabinet records); one field, no date or status changed. Previous hash d355e55bfc314462e3f4f679ee51ebc7ce9a15bbc5e52cab086f220871b00a39.
-Amended 2026-12-13 before publication: local_file paths made relative to the paper folder (data/raw/...) so the table is portable; no other field changed. Previous hash 3a4c0600ccabd9c23bed5af1e001f645ce167ef0b4113063232f9529e2d5b71a.
+Amended 2026-12-12 after adjudication: N258 class A -> cabinet (federal notice, as the other Cabinet records); one field, no date or status changed. Previous hash d355e55bfc314462e3f4f679ee51ebc7ce9a15bbc5e52cab086f220871b00a39.
+Amended 2026-12-13 before the version 1.0 deposit: file references made portable; no other field changed. Previous hash 3a4c0600ccabd9c23bed5af1e001f645ce167ef0b4113063232f9529e2d5b71a.
+Public export 2026-12-14 (version 2.0): the working-file path column was removed and workflow wording or quoted notice text in 7 notes was replaced (publication redactions; no date, status, class or other analytical field changed). Hash of the approved project table e70998f27ebd20f00df72d3322487d1320660e138970c52a708938b7bdc99534.

@@ -1,0 +1,8 @@
+analysis,group,value,holiday_years,exact,exact_pct,wrong_date,correct_days,missing_days,extra_days,union_days,day_agreement_pct
+follow-up,all,,185,118,63.8,45,227,79,51,357,63.6
+follow-up,notice,on_or_after,185,118,63.8,45,227,79,51,357,63.6
+follow-up,occasion,fixed,109,109,100.0,0,109,0,0,109,100.0
+follow-up,occasion,lunar,71,9,12.7,45,118,74,51,243,48.6
+follow-up,occasion,one-off,5,0,0.0,0,0,5,0,5,0.0
+follow-up,timing,historical,176,113,64.2,42,217,76,47,340,63.8
+follow-up,timing,same-year,9,5,55.6,3,10,3,4,17,58.8

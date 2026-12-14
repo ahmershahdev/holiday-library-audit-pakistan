@@ -1,4 +1,4 @@
-<!-- Public copy of protocol v1. Two administrative lines are redacted; the frozen original has SHA-256 197b35bc8e5e40bc4eb522f0f6523d0a5a3fc9f6e9f030f0548686bb6b53f4d9. -->
+<!-- Public copy of protocol v1 with two administrative instructions omitted. SHA-256 of the frozen original: 197b35bc8e5e40bc4eb522f0f6523d0a5a3fc9f6e9f030f0548686bb6b53f4d9. -->
 # Comparison rules (v1, frozen 2026-12-12)
 
 **Owner decisions, 2026-12-11.** Pakistan only, Python `holidays` only, and national public holidays only. The time-to-fix clock starts when the official notice becomes public.
@@ -55,5 +55,4 @@ The owner accepted the class rule on 2026-12-11. Examples read that day include 
 ## Before running the comparison
 
 - Complete the independent search and source validation. Record remaining unknowns, approve the source table and record its SHA-256 before joining it to library outputs.
-- Complete the independent re-entry check. [Administrative note on choosing the checker redacted.]
-- [Administrative note on conflict-of-interest wording for anonymous review redacted.]
+- Complete the independent re-entry check.

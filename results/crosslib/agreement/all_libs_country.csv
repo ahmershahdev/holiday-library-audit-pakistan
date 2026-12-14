@@ -1,0 +1,129 @@
+country,year,library_count,covering_libraries,all_agree_days,not_all_agree_days,union_days
+PK,,3,"date-holidays, holidays, jollyday",176,235,411
+PK,2007,3,"date-holidays, holidays, jollyday",9,12,21
+PK,2008,3,"date-holidays, holidays, jollyday",9,11,20
+PK,2009,3,"date-holidays, holidays, jollyday",9,14,23
+PK,2010,3,"date-holidays, holidays, jollyday",8,12,20
+PK,2011,3,"date-holidays, holidays, jollyday",7,13,20
+PK,2012,3,"date-holidays, holidays, jollyday",8,12,20
+PK,2013,3,"date-holidays, holidays, jollyday",8,12,20
+PK,2014,3,"date-holidays, holidays, jollyday",7,15,22
+PK,2015,3,"date-holidays, holidays, jollyday",7,16,23
+PK,2016,3,"date-holidays, holidays, jollyday",7,13,20
+PK,2017,3,"date-holidays, holidays, jollyday",7,13,20
+PK,2018,3,"date-holidays, holidays, jollyday",8,12,20
+PK,2019,3,"date-holidays, holidays, jollyday",7,12,19
+PK,2020,3,"date-holidays, holidays, jollyday",8,13,21
+PK,2021,3,"date-holidays, holidays, jollyday",8,13,21
+PK,2022,3,"date-holidays, holidays, jollyday",9,12,21
+PK,2023,3,"date-holidays, holidays, jollyday",13,8,21
+PK,2024,3,"date-holidays, holidays, jollyday",13,8,21
+PK,2025,3,"date-holidays, holidays, jollyday",13,7,20
+PK,2026,3,"date-holidays, holidays, jollyday",11,7,18
+IN,,3,"date-holidays, holidays, jollyday",60,300,360
+IN,2007,3,"date-holidays, holidays, jollyday",3,17,20
+IN,2008,3,"date-holidays, holidays, jollyday",3,12,15
+IN,2009,3,"date-holidays, holidays, jollyday",3,16,19
+IN,2010,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2011,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2012,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2013,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2014,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2015,3,"date-holidays, holidays, jollyday",3,16,19
+IN,2016,3,"date-holidays, holidays, jollyday",3,16,19
+IN,2017,3,"date-holidays, holidays, jollyday",3,14,17
+IN,2018,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2019,3,"date-holidays, holidays, jollyday",3,16,19
+IN,2020,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2021,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2022,3,"date-holidays, holidays, jollyday",3,14,17
+IN,2023,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2024,3,"date-holidays, holidays, jollyday",3,15,18
+IN,2025,3,"date-holidays, holidays, jollyday",3,14,17
+IN,2026,3,"date-holidays, holidays, jollyday",3,15,18
+BD,,3,"date-holidays, holidays, jollyday",185,377,562
+BD,2007,3,"date-holidays, holidays, jollyday",11,20,31
+BD,2008,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2009,3,"date-holidays, holidays, jollyday",9,20,29
+BD,2010,3,"date-holidays, holidays, jollyday",9,18,27
+BD,2011,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2012,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2013,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2014,3,"date-holidays, holidays, jollyday",9,18,27
+BD,2015,3,"date-holidays, holidays, jollyday",9,21,30
+BD,2016,3,"date-holidays, holidays, jollyday",9,18,27
+BD,2017,3,"date-holidays, holidays, jollyday",9,17,26
+BD,2018,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2019,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2020,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2021,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2022,3,"date-holidays, holidays, jollyday",9,17,26
+BD,2023,3,"date-holidays, holidays, jollyday",10,17,27
+BD,2024,3,"date-holidays, holidays, jollyday",10,21,31
+BD,2025,3,"date-holidays, holidays, jollyday",9,19,28
+BD,2026,3,"date-holidays, holidays, jollyday",10,19,29
+LK,,2,"date-holidays, holidays",161,704,865
+LK,2007,2,"date-holidays, holidays",17,17,34
+LK,2008,2,"date-holidays, holidays",6,37,43
+LK,2009,2,"date-holidays, holidays",6,39,45
+LK,2010,2,"date-holidays, holidays",7,37,44
+LK,2011,2,"date-holidays, holidays",8,35,43
+LK,2012,2,"date-holidays, holidays",6,40,46
+LK,2013,2,"date-holidays, holidays",6,40,46
+LK,2014,2,"date-holidays, holidays",8,33,41
+LK,2015,2,"date-holidays, holidays",7,36,43
+LK,2016,2,"date-holidays, holidays",7,38,45
+LK,2017,2,"date-holidays, holidays",5,39,44
+LK,2018,2,"date-holidays, holidays",7,38,45
+LK,2019,2,"date-holidays, holidays",7,37,44
+LK,2020,2,"date-holidays, holidays",6,43,49
+LK,2021,2,"date-holidays, holidays",6,39,45
+LK,2022,2,"date-holidays, holidays",7,39,46
+LK,2023,2,"date-holidays, holidays",8,36,44
+LK,2024,2,"date-holidays, holidays",6,41,47
+LK,2025,2,"date-holidays, holidays",6,39,45
+LK,2026,2,"date-holidays, holidays",25,1,26
+MV,,2,"holidays, jollyday",345,41,386
+MV,2007,2,"holidays, jollyday",18,3,21
+MV,2008,2,"holidays, jollyday",18,2,20
+MV,2009,2,"holidays, jollyday",17,2,19
+MV,2010,2,"holidays, jollyday",17,2,19
+MV,2011,2,"holidays, jollyday",17,2,19
+MV,2012,2,"holidays, jollyday",17,2,19
+MV,2013,2,"holidays, jollyday",17,2,19
+MV,2014,2,"holidays, jollyday",18,2,20
+MV,2015,2,"holidays, jollyday",18,2,20
+MV,2016,2,"holidays, jollyday",18,2,20
+MV,2017,2,"holidays, jollyday",17,2,19
+MV,2018,2,"holidays, jollyday",17,2,19
+MV,2019,2,"holidays, jollyday",17,2,19
+MV,2020,2,"holidays, jollyday",17,2,19
+MV,2021,2,"holidays, jollyday",17,2,19
+MV,2022,2,"holidays, jollyday",17,2,19
+MV,2023,2,"holidays, jollyday",17,2,19
+MV,2024,2,"holidays, jollyday",17,2,19
+MV,2025,2,"holidays, jollyday",17,2,19
+MV,2026,2,"holidays, jollyday",17,2,19
+AF,,2,"holidays, jollyday",154,214,368
+AF,2007,2,"holidays, jollyday",9,10,19
+AF,2008,2,"holidays, jollyday",9,7,16
+AF,2009,2,"holidays, jollyday",10,8,18
+AF,2010,2,"holidays, jollyday",9,8,17
+AF,2011,2,"holidays, jollyday",9,6,15
+AF,2012,2,"holidays, jollyday",8,9,17
+AF,2013,2,"holidays, jollyday",9,9,18
+AF,2014,2,"holidays, jollyday",6,15,21
+AF,2015,2,"holidays, jollyday",7,15,22
+AF,2016,2,"holidays, jollyday",4,19,23
+AF,2017,2,"holidays, jollyday",5,16,21
+AF,2018,2,"holidays, jollyday",6,15,21
+AF,2019,2,"holidays, jollyday",8,11,19
+AF,2020,2,"holidays, jollyday",8,11,19
+AF,2021,2,"holidays, jollyday",7,10,17
+AF,2022,2,"holidays, jollyday",10,5,15
+AF,2023,2,"holidays, jollyday",8,9,17
+AF,2024,2,"holidays, jollyday",6,13,19
+AF,2025,2,"holidays, jollyday",7,11,18
+AF,2026,2,"holidays, jollyday",9,7,16
+NP,,1,holidays,,,
+BT,,1,holidays,,,

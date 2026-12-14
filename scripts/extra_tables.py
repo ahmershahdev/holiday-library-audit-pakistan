@@ -1,4 +1,4 @@
-"""Extra tables asked for by the reviews (results/review*_codex_2026-12-12.md). Writes results/extra/*.csv.
+"""Extra descriptive tables. Writes results/extra/*.csv.
 
 1. episodes_by_release.csv  episodes opened and closed at each release (primary and follow-up)
 2. timing_by_occasion.csv   exact agreement cross-tabulated by occasion type x notice timing x release-year position

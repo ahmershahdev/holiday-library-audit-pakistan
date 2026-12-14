@@ -1,0 +1,186 @@
+analysis,version,release_date_pkt,holiday,year,occasion_type,timing,before_final_notice,same_day_as_notice,official,library,correct,missing,extra,union,exact,wrong_date
+follow-up,4.0.1,2026-12-06,Ashura,2007,lunar,historical,False,False,2007-01-29;2007-01-30,2007-01-28;2007-01-29,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2008,lunar,historical,False,False,2008-01-19;2008-01-20,2008-01-18;2008-01-19,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2009,lunar,historical,False,False,2009-01-07;2009-01-08;2009-12-27;2009-12-28,2009-01-06;2009-01-07;2009-12-26;2009-12-27,2,2,2,6,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2010,lunar,historical,False,False,2010-12-16;2010-12-17,2010-12-15;2010-12-16,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2011,lunar,historical,False,False,2011-12-05;2011-12-06,2011-12-04;2011-12-05,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2012,lunar,historical,False,False,2012-11-24;2012-11-25,2012-11-23;2012-11-24,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2013,lunar,historical,False,False,2013-11-14;2013-11-15,2013-11-12;2013-11-13,0,2,2,4,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2014,lunar,historical,False,False,2014-11-03;2014-11-04,2014-11-02;2014-11-03,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2015,lunar,historical,False,False,2015-10-23;2015-10-24,2015-10-22;2015-10-23,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2016,lunar,historical,False,False,2016-10-11;2016-10-12,2016-10-10;2016-10-11,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2018,lunar,historical,False,False,2018-09-20;2018-09-21,2018-09-19;2018-09-20,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2020,lunar,historical,False,False,2020-08-29;2020-08-30,2020-08-28;2020-08-29,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2022,lunar,historical,False,False,2022-08-08;2022-08-09,2022-08-07;2022-08-08,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2023,lunar,historical,False,False,2023-07-28;2023-07-29,2023-07-27;2023-07-28,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2024,lunar,historical,False,False,2024-07-16;2024-07-17,2024-07-15;2024-07-16,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2025,lunar,historical,False,False,2025-07-05;2025-07-06,2025-07-04;2025-07-05,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Ashura,2026,lunar,same-year,False,False,2026-06-25;2026-06-26,2026-06-24;2026-06-25,1,1,1,3,False,True
+follow-up,4.0.1,2026-12-06,Benazir Bhutto martyrdom day,2008,one-off,historical,False,False,2008-12-27,,0,1,0,1,False,False
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2007,lunar,historical,False,False,2007-04-01,2007-03-31,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2008,lunar,historical,False,False,2008-03-21,2008-03-20,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2009,lunar,historical,False,False,2009-03-10,2009-03-09,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2010,lunar,historical,False,False,2010-02-27,2010-02-26,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2011,lunar,historical,False,False,2011-02-16,2011-02-15,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2012,lunar,historical,False,False,2012-02-05,2012-02-04,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2013,lunar,historical,False,False,2013-01-25,2013-01-24,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2014,lunar,historical,False,False,2014-01-14,2014-01-13,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2015,lunar,historical,False,False,2015-01-04;2015-12-24,2015-01-03;2015-12-23,0,2,2,4,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2019,lunar,historical,False,False,2019-11-10,2019-11-09,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2020,lunar,historical,False,False,2020-10-30,2020-10-29,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2021,lunar,historical,False,False,2021-10-19,2021-10-18,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2023,lunar,historical,False,False,2023-09-29,2023-09-27,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2024,lunar,historical,False,False,2024-09-17,2024-09-15,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2025,lunar,historical,False,False,2025-09-06,2025-09-04,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid Milad-un-Nabi,2026,lunar,same-year,False,False,2026-08-26,2026-08-25,0,1,1,2,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2007,lunar,historical,False,False,2007-01-01;2007-01-02;2007-12-20;2007-12-21;2007-12-22,2007-01-01;2007-01-02;2007-12-20;2007-12-21;2007-12-22,5,0,0,5,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2008,lunar,historical,False,False,2008-12-08;2008-12-09;2008-12-10,2008-12-08;2008-12-09;2008-12-10,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2009,lunar,historical,False,False,2009-11-27;2009-11-28;2009-11-29;2009-11-30,2009-11-27;2009-11-28;2009-11-29,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2010,lunar,historical,False,False,2010-11-17;2010-11-18;2010-11-19,2010-11-16;2010-11-17;2010-11-18,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2011,lunar,historical,False,False,2011-11-07;2011-11-08,2011-11-06;2011-11-07;2011-11-08,2,0,1,3,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2012,lunar,historical,False,False,2012-10-26;2012-10-27;2012-10-28;2012-10-29,2012-10-26;2012-10-27;2012-10-28,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2013,lunar,historical,False,False,2013-10-15;2013-10-16;2013-10-17;2013-10-18,2013-10-15;2013-10-16;2013-10-17,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2014,lunar,historical,False,False,2014-10-06;2014-10-07;2014-10-08,2014-10-04;2014-10-05;2014-10-06,1,2,2,5,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2015,lunar,historical,False,False,2015-09-24;2015-09-25;2015-09-26,2015-09-23;2015-09-24;2015-09-25,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2016,lunar,historical,False,False,2016-09-12;2016-09-13;2016-09-14,2016-09-11;2016-09-12;2016-09-13,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2018,lunar,historical,False,False,2018-08-21;2018-08-22;2018-08-23,2018-08-21;2018-08-22;2018-08-23,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2019,lunar,historical,False,False,2019-08-12;2019-08-13;2019-08-14;2019-08-15,2019-08-11;2019-08-12;2019-08-13,2,2,1,5,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2020,lunar,historical,False,False,2020-07-31;2020-08-01;2020-08-02,2020-07-31;2020-08-01;2020-08-02,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2021,lunar,historical,False,False,2021-07-20;2021-07-21;2021-07-22,2021-07-20;2021-07-21;2021-07-22,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2022,lunar,historical,False,False,2022-07-08;2022-07-09;2022-07-10;2022-07-11;2022-07-12,2022-07-09;2022-07-10;2022-07-11,3,2,0,5,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2023,lunar,historical,False,False,2023-06-28;2023-06-29;2023-06-30,2023-06-28;2023-06-29;2023-06-30,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2024,lunar,historical,False,False,2024-06-17;2024-06-18;2024-06-19,2024-06-16;2024-06-17;2024-06-18,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2025,lunar,historical,False,False,2025-06-06;2025-06-07;2025-06-08;2025-06-09,2025-06-06;2025-06-07;2025-06-08,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Azha,2026,lunar,same-year,False,False,2026-05-26;2026-05-27;2026-05-28,2026-05-27;2026-05-28;2026-05-29,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2007,lunar,historical,False,False,2007-10-13;2007-10-14;2007-10-15;2007-10-16,2007-10-13;2007-10-14;2007-10-15,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2008,lunar,historical,False,False,2008-10-01;2008-10-02;2008-10-03,2008-10-01;2008-10-02;2008-10-03,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2009,lunar,historical,False,False,2009-09-21;2009-09-22;2009-09-23,2009-09-20;2009-09-21;2009-09-22,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2010,lunar,historical,False,False,2010-09-10;2010-09-11;2010-09-12;2010-09-13,2010-09-10;2010-09-11;2010-09-12,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2011,lunar,historical,False,False,2011-08-31;2011-09-01;2011-09-02;2011-09-03,2011-08-30;2011-08-31;2011-09-01,2,2,1,5,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2012,lunar,historical,False,False,2012-08-20;2012-08-21;2012-08-22,2012-08-19;2012-08-20;2012-08-21,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2013,lunar,historical,False,False,2013-08-08;2013-08-09;2013-08-10,2013-08-08;2013-08-09;2013-08-10,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2014,lunar,historical,False,False,2014-07-29;2014-07-30;2014-07-31;2014-08-01,2014-07-28;2014-07-29;2014-07-30,2,2,1,5,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2015,lunar,historical,False,False,2015-07-17;2015-07-18;2015-07-19;2015-07-20;2015-07-21,2015-07-17;2015-07-18;2015-07-19,3,2,0,5,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2016,lunar,historical,False,False,2016-07-05;2016-07-06;2016-07-07;2016-07-08,2016-07-06;2016-07-07;2016-07-08,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2018,lunar,historical,False,False,2018-06-15;2018-06-16;2018-06-17;2018-06-18,2018-06-15;2018-06-16;2018-06-17,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2019,lunar,historical,False,False,2019-06-04;2019-06-05;2019-06-06;2019-06-07,2019-06-04;2019-06-05;2019-06-06,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2020,lunar,historical,False,False,2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27,2020-05-24;2020-05-25;2020-05-26,3,3,0,6,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2021,lunar,historical,False,False,2021-05-10;2021-05-11;2021-05-12;2021-05-13;2021-05-14;2021-05-15,2021-05-13;2021-05-14;2021-05-15,3,3,0,6,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2022,lunar,historical,False,False,2022-05-02;2022-05-03;2022-05-04;2022-05-05,2022-05-02;2022-05-03;2022-05-04,3,1,0,4,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2023,lunar,historical,False,False,2023-04-21;2023-04-22;2023-04-23;2023-04-24;2023-04-25,2023-04-21;2023-04-22;2023-04-23,3,2,0,5,False,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2024,lunar,historical,False,False,2024-04-10;2024-04-11;2024-04-12,2024-04-10;2024-04-11;2024-04-12,3,0,0,3,True,False
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2025,lunar,historical,False,False,2025-03-31;2025-04-01;2025-04-02,2025-03-30;2025-03-31;2025-04-01,2,1,1,4,False,True
+follow-up,4.0.1,2026-12-06,Eid-ul-Fitr,2026,lunar,same-year,False,False,2026-03-20;2026-03-21,2026-03-20;2026-03-21;2026-03-22,2,0,1,3,False,False
+follow-up,4.0.1,2026-12-06,General Election,2008,one-off,historical,False,False,2008-02-18,,0,1,0,1,False,False
+follow-up,4.0.1,2026-12-06,General Election,2018,one-off,historical,False,False,2018-07-25,,0,1,0,1,False,False
+follow-up,4.0.1,2026-12-06,General Election,2024,one-off,historical,False,False,2024-02-08,,0,1,0,1,False,False
+follow-up,4.0.1,2026-12-06,Independence Day,2007,fixed,historical,False,False,2007-08-14,2007-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2008,fixed,historical,False,False,2008-08-14,2008-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2009,fixed,historical,False,False,2009-08-14,2009-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2010,fixed,historical,False,False,2010-08-14,2010-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2011,fixed,historical,False,False,2011-08-14,2011-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2012,fixed,historical,False,False,2012-08-14,2012-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2013,fixed,historical,False,False,2013-08-14,2013-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2014,fixed,historical,False,False,2014-08-14,2014-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2015,fixed,historical,False,False,2015-08-14,2015-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2016,fixed,historical,False,False,2016-08-14,2016-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2017,fixed,historical,False,False,2017-08-14,2017-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2018,fixed,historical,False,False,2018-08-14,2018-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2020,fixed,historical,False,False,2020-08-14,2020-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2021,fixed,historical,False,False,2021-08-14,2021-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2022,fixed,historical,False,False,2022-08-14,2022-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2023,fixed,historical,False,False,2023-08-14,2023-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2024,fixed,historical,False,False,2024-08-14,2024-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2025,fixed,historical,False,False,2025-08-14,2025-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Independence Day,2026,fixed,same-year,False,False,2026-08-14,2026-08-14,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2007,fixed,historical,False,False,2007-11-09,2007-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2009,fixed,historical,False,False,2009-11-09,2009-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2010,fixed,historical,False,False,2010-11-09,2010-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2011,fixed,historical,False,False,2011-11-09,2011-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2012,fixed,historical,False,False,2012-11-09,2012-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2013,fixed,historical,False,False,2013-11-09,2013-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2014,fixed,historical,False,False,2014-11-09,2014-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2022,fixed,historical,False,False,2022-11-09,2022-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2023,fixed,historical,False,False,2023-11-09,2023-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2024,fixed,historical,False,False,2024-11-09,2024-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2025,fixed,historical,False,False,2025-11-09,2025-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Iqbal Day,2026,fixed,same-year,False,False,2026-11-09,2026-11-09,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2007,fixed,historical,False,False,2007-02-05,2007-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2008,fixed,historical,False,False,2008-02-05,2008-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2009,fixed,historical,False,False,2009-02-05,2009-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2010,fixed,historical,False,False,2010-02-05,2010-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2011,fixed,historical,False,False,2011-02-05,2011-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2012,fixed,historical,False,False,2012-02-05,2012-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2013,fixed,historical,False,False,2013-02-05,2013-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2014,fixed,historical,False,False,2014-02-05,2014-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2015,fixed,historical,False,False,2015-02-05,2015-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2016,fixed,historical,False,False,2016-02-05,2016-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2017,fixed,historical,False,False,2017-02-05,2017-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2018,fixed,historical,False,False,2018-02-05,2018-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2019,fixed,historical,False,False,2019-02-05,2019-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2020,fixed,historical,False,False,2020-02-05,2020-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2022,fixed,historical,False,False,2022-02-05,2022-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2023,fixed,historical,False,False,2023-02-05,2023-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2024,fixed,historical,False,False,2024-02-05,2024-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2025,fixed,historical,False,False,2025-02-05,2025-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Kashmir Solidarity Day,2026,fixed,same-year,False,False,2026-02-05,2026-02-05,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2007,fixed,historical,False,False,2007-05-01,2007-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2008,fixed,historical,False,False,2008-05-01,2008-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2009,fixed,historical,False,False,2009-05-01,2009-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2010,fixed,historical,False,False,2010-05-01,2010-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2011,fixed,historical,False,False,2011-05-01,2011-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2012,fixed,historical,False,False,2012-05-01,2012-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2013,fixed,historical,False,False,2013-05-01,2013-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2014,fixed,historical,False,False,2014-05-01,2014-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2015,fixed,historical,False,False,2015-05-01,2015-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2016,fixed,historical,False,False,2016-05-01,2016-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2017,fixed,historical,False,False,2017-05-01,2017-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2018,fixed,historical,False,False,2018-05-01,2018-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2019,fixed,historical,False,False,2019-05-01,2019-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2020,fixed,historical,False,False,2020-05-01,2020-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2021,fixed,historical,False,False,2021-05-01,2021-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2022,fixed,historical,False,False,2022-05-01,2022-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2023,fixed,historical,False,False,2023-05-01,2023-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2024,fixed,historical,False,False,2024-05-01,2024-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2025,fixed,historical,False,False,2025-05-01,2025-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Labour Day,2026,fixed,same-year,False,False,2026-05-01,2026-05-01,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2007,fixed,historical,False,False,2007-03-23,2007-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2009,fixed,historical,False,False,2009-03-23,2009-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2010,fixed,historical,False,False,2010-03-23,2010-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2011,fixed,historical,False,False,2011-03-23,2011-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2012,fixed,historical,False,False,2012-03-23,2012-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2014,fixed,historical,False,False,2014-03-23,2014-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2015,fixed,historical,False,False,2015-03-23,2015-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2016,fixed,historical,False,False,2016-03-23,2016-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2017,fixed,historical,False,False,2017-03-23,2017-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2018,fixed,historical,False,False,2018-03-23,2018-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2019,fixed,historical,False,False,2019-03-23,2019-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2020,fixed,historical,False,False,2020-03-23,2020-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2021,fixed,historical,False,False,2021-03-23,2021-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2022,fixed,historical,False,False,2022-03-23,2022-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2023,fixed,historical,False,False,2023-03-23,2023-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2024,fixed,historical,False,False,2024-03-23,2024-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2025,fixed,historical,False,False,2025-03-23,2025-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Pakistan Day,2026,fixed,same-year,False,False,2026-03-23,2026-03-23,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2007,fixed,historical,False,False,2007-12-25,2007-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2008,fixed,historical,False,False,2008-12-25,2008-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2009,fixed,historical,False,False,2009-12-25,2009-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2010,fixed,historical,False,False,2010-12-25,2010-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2011,fixed,historical,False,False,2011-12-25,2011-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2012,fixed,historical,False,False,2012-12-25,2012-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2013,fixed,historical,False,False,2013-12-25,2013-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2014,fixed,historical,False,False,2014-12-25,2014-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2015,fixed,historical,False,False,2015-12-25,2015-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2016,fixed,historical,False,False,2016-12-25,2016-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2017,fixed,historical,False,False,2017-12-25,2017-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2018,fixed,historical,False,False,2018-12-25,2018-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2019,fixed,historical,False,False,2019-12-25,2019-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2020,fixed,historical,False,False,2020-12-25,2020-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2021,fixed,historical,False,False,2021-12-25,2021-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2022,fixed,historical,False,False,2022-12-25,2022-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2023,fixed,historical,False,False,2023-12-25,2023-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2024,fixed,historical,False,False,2024-12-25,2024-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Quaid-e-Azam Day,2025,fixed,historical,False,False,2025-12-25,2025-12-25,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Youm-e-Ishq-e-Rasool,2012,one-off,historical,False,False,2012-09-21,,0,1,0,1,False,False
+follow-up,4.0.1,2026-12-06,Youm-e-Takbeer,2024,fixed,historical,False,False,2024-05-28,2024-05-28,1,0,0,1,True,False
+follow-up,4.0.1,2026-12-06,Youm-e-Takbeer,2025,fixed,historical,False,False,2025-05-28,2025-05-28,1,0,0,1,True,False

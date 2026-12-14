@@ -1,0 +1,23 @@
+library,library_label,holiday,approved_by_owner
+date-holidays,Ashura,Ashura,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Birthday of Muhammad (Mawlid),Eid Milad-un-Nabi,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,End of Ramadan (Eid al-Fitr),Eid-ul-Fitr,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Feast of the Sacrifice (Eid al-Adha),Eid-ul-Azha,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Independence Day,Independence Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Iqbal Day,Iqbal Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Kashmir Day,Kashmir Solidarity Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Labour Day,Labour Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Pakistan Day,Pakistan Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Quaid-e-Azam Day,Quaid-e-Azam Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+date-holidays,Youm-e-Takbeer,Youm-e-Takbeer,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Ashura,Ashura,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Eid ul-Adha,Eid-ul-Azha,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Eid ul-Fitr,Eid-ul-Fitr,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Independence Day,Independence Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Iqbal Day,Iqbal Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Kashmir Day,Kashmir Solidarity Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Labour day,Labour Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Mawlid an-Nabi,Eid Milad-un-Nabi,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Pakistan Day,Pakistan Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Quaid-e-Azam Day,Quaid-e-Azam Day,delegated 2026-12-14: Claude Code first coder; Codex second coder
+jollyday,Youm-e-Takbeer,Youm-e-Takbeer,delegated 2026-12-14: Claude Code first coder; Codex second coder

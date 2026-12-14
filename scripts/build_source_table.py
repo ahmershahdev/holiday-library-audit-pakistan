@@ -35,14 +35,14 @@ CORRECTIONS = {
     (2023, 11): dict(status="superseded", why="Replaced by BPRD CL 12/2023 (28-30 June) enclosing the government notification"),
     (2014, 30): dict(cls="A", holiday="Eid-ul-Azha", occasion_type="lunar", dates="2014-10-06;2014-10-07;2014-10-08",
                      archive="http://web.archive.org/web/20180224025157/http://www.sbp.org.pk:80/bprd/2014/CL30.htm",
-                     sha="af54ae692614", why="Not fetched in the batch run; fetched and read separately"),
+                     sha="af54ae692614", why="Fetched and read individually"),
     (2014, 32): dict(cls="A", holiday="Ashura", occasion_type="lunar", dates="2014-11-03;2014-11-04",
-                     sha="46cab4e2fe68", why="Not fetched in the batch run; fetched and read separately; same circular as the cited copy"),
+                     sha="46cab4e2fe68", why="Fetched and read individually; same circular as the cited copy"),
 }
 CORRECTIONS[(2026, 13)] = dict(archive="https://web.archive.org/web/20261212143559id_/https://www.sbp.org.pk/circulars/bprd-circular-letter-no-13-of-2026", sha="b85be137ebfd",
-                               why="Live only until archived by Save Page Now 2026-12-12 at owner's request")
+                               why="Live only until archived by Save Page Now 2026-12-12")
 
-CORRECTIONS[(2021, 2)] = dict(cls="B", why="Adjudicated after blind re-entry (Codex D028): 'as announced by the Government' refers to the one-minute silence, not the holiday; no declaring authority for the holiday")
+CORRECTIONS[(2021, 2)] = dict(cls="B", why="The circular attributes the one-minute silence to the Government. It provides no declaring authority for the holiday")
 
 # Circulars that declare two holidays: split into one record per holiday
 SPLITS = {
@@ -57,12 +57,12 @@ EXTRA = [
          source_url="https://www.sbp.org.pk/circulars/bprd-circular-letter-no-31-of-2006",
          archive_original_url="https://web.archive.org/web/20261212143455id_/https://www.sbp.org.pk/circulars/bprd-circular-letter-no-31-of-2006",
          original_sha256="05b230d08559c086f875e41578b823ed246ff11916ed79d24fe1e9f61ff17dfe",
-         note="Declared by the Government of Pakistan; issued in 2006 for January 2007; archived by Save Page Now 2026-12-12 at owner's request"),
+         note="Declared by the Government of Pakistan; issued in 2006 for January 2007; archived by Save Page Now 2026-12-12"),
     dict(year=2026, holiday="Eid-ul-Azha", occasion_type="lunar", declared_dates="2026-05-26;2026-05-27;2026-05-28",
          notice_no="Cabinet Division No.10-01/2026-Min-II", issue_date="2026-05-20", cls="cabinet", issuer="Cabinet Division",
          source_url="https://cabinet.gov.pk", archive_original_url="https://web.archive.org/web/20260715114627id_/https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Eid-ul-Azha-holidays-Notification-20_05_2026.pdf",
          original_sha256="7ea98f2cd6070f7033e2fb44625eab662f162ae431521a34be5730eeb9cd982d", folder="federal",
-         note="Federal press release (found by Codex search, read by Claude Code); SBP CL 12/2026 is live only"),
+         note="Federal press release; SBP CL 12/2026 is live only"),
 ]
 
 COLS = ["record", "year", "holiday", "occasion_type", "declared_dates", "status", "issuer", "notice_no", "issue_date",

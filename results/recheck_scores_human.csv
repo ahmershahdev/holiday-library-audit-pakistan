@@ -1,0 +1,26 @@
+doc_id,record,holiday_final,holiday_human,dates_final,dates_human,dates_codex,dates_agree_final,dates_agree_codex,issue_final,issue_human,issue_agree,class_final,class_human,class_agree,notes_human
+D001,N003,Kashmir Solidarity Day,Kashmir Day,2007-02-05,2007-02-05,2007-02-05,True,True,2007-02-02,2007-02-02,True,A,A,True,
+D002,N006,Labour Day,Labour Day,2007-05-01,2007-05-01,2007-05-01,True,True,2007-04-28,2007-04-28,True,A,A,True,
+D003,N012,Eid-ul-Azha,Eid-ul-Azha,2007-12-20;2007-12-21;2007-12-22,2007-12-20;2007-12-21;2007-12-22,2007-12-20;2007-12-21;2007-12-22,True,True,2007-12-17,2007-12-17,True,A,A,True,
+D004,N016,Kashmir Solidarity Day,Kashmir Solidarity Day,2008-02-05,2008-02-05,2008-02-05,True,True,2008-02-01,2008-02-01,True,A,A,True,
+D005,N018,Eid Milad-un-Nabi,Eid Milad-un-Nabi (SAW),2008-03-21,2008-03-21,2008-03-21,True,True,2008-03-19,2008-03-19,True,A,A,True,
+D006,N034,Independence Day,Independence Day,2009-08-14,2009-08-14,2009-08-14,True,True,2009-08-10,2009-08-10,True,A,A,True,
+D007,N038,Eid-ul-Azha,Eid-ul-Azha,2009-11-27;2009-11-28;2009-11-29;2009-11-30,2009-11-27;2009-11-28;2009-11-29;2009-11-30,2009-11-27;2009-11-28;2009-11-29;2009-11-30,True,True,2009-11-24,2009-11-24,True,A,A,True,
+D008,N039,Quaid-e-Azam Day,Quaid-e-Azam Day / Christmas,2009-12-25,2009-12-25,2009-12-25,True,True,2009-12-22,2009-12-22,True,A,A,True,
+D009,N069,Eid Milad-un-Nabi,Eid Milad-un-Nabi (SAW) and Kashmir Day,2012-02-05,2012-02-05,2012-02-05,True,True,2012-02-03,2012-02-03,True,A,A,True,The document notes that the date was already a Sunday holiday.
+D010,N093,Iqbal Day,Iqbal Day,2013-11-09,2013-11-09,2013-11-09,True,True,2013-11-07,2013-11-07,True,A,A,True,The document notes that the date was already a holiday.
+D011,N094,Ashura,Ashura,2013-11-14;2013-11-15,2013-11-14;2013-11-15,2013-11-14;2013-11-15,True,True,2013-11-13,2013-11-13,True,A,A,True,
+D012,N104,Eid-ul-Azha,Eid-ul-Azha,2014-10-06;2014-10-07;2014-10-08,2014-10-06;2014-10-07;2014-10-08,2014-10-06;2014-10-07;2014-10-08,True,True,2014-10-01,2014-10-01,True,A,A,True,
+D013,N112,Labour Day,Labour Day,2015-05-01,2015-05-01,2015-05-01,True,True,2015-04-28,2015-04-28,True,A,A,True,
+D014,N115,Eid-ul-Fitr,Eid-ul-Fitr,2015-07-17;2015-07-18;2015-07-19;2015-07-20;2015-07-21,2015-07-17;2015-07-18;2015-07-19;2015-07-20;2015-07-21,2015-07-17;2015-07-18;2015-07-19;2015-07-20;2015-07-21,True,True,2015-07-13,2015-07-13,True,A,A,True,
+D015,N116,Independence Day,Independence Day,2015-08-14,2015-08-14,2015-08-14,True,True,2015-08-11,2015-08-11,True,A,A,True,
+D016,N153,Independence Day,Independence Day,2018-08-14,2018-08-14,2018-08-14,True,True,2018-08-08,2018-08-08,True,A,A,True,
+D017,N155,Ashura,Ashura,2018-09-20;2018-09-21,2018-09-20;2018-09-21,2018-09-20;2018-09-21,True,True,2018-09-18,2018-09-18,True,B_confirmed,B,False,The notice names Ashura but does not identify who declared the holidays.
+D018,N170,Kashmir Solidarity Day,Kashmir Day,2020-02-05,2020-02-05,2020-02-05,True,True,2020-02-04,2020-02-04,True,A,A,True,
+D019,N174,Eid-ul-Fitr,Eid-ul-Fitr,2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27,2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27,2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27,True,True,2020-05-20,2020-05-20,True,B_confirmed,B,False,The notice names Eid-ul-Fitr but does not identify who declared the holidays.
+D020,N197,Labour Day,Labour Day,2022-05-01,2022-05-01,2022-05-01,True,True,2022-04-26,2022-04-26,True,A,A,True,
+D021,N230,Ashura,Ashura,2024-07-16;2024-07-17,2024-07-16;2024-07-17,2024-07-16;2024-07-17,True,True,2024-07-10,2024-07-10,True,B_confirmed,B,False,The notice names Ashura but does not identify who declared the holidays.
+D022,N252,Kashmir Solidarity Day,Kashmir Day,2026-02-05,2026-02-05,2026-02-05,True,True,2026-02-03,2026-02-03,True,A,A,True,
+D023,N257,Eid-ul-Azha,Eid-ul-Azha,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,True,True,2026-05-20,2026-05-20,True,cabinet,F,False,
+D024,N259,Eid-ul-Azha,Eid-ul-Adha,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,2026-05-26;2026-05-27;2026-05-28,True,True,2026-05-22,2026-05-22,True,B,B,True,The notice calls these public holidays but does not identify who declared them.
+D025,N260,Ashura,Ashura,2026-06-25;2026-06-26,2026-06-25;2026-06-26,2026-06-25;2026-06-26,True,True,2026-06-23,2026-06-23,True,A,A,True,

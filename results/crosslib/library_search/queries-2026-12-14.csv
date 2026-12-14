@@ -1,0 +1,25 @@
+registry,query,access_date,url,status,returned,detail
+PyPI,holiday,2026-12-14,https://pypi.org/search/?q=holiday,unavailable,,Scripted HTML search unavailable. No search results or explicit empty-results marker in HTML. PyPI has no public search API.
+PyPI,holidays,2026-12-14,https://pypi.org/search/?q=holidays,unavailable,,Scripted HTML search unavailable. No search results or explicit empty-results marker in HTML. PyPI has no public search API.
+PyPI,public holidays,2026-12-14,https://pypi.org/search/?q=public+holidays,unavailable,,Scripted HTML search unavailable. No search results or explicit empty-results marker in HTML. PyPI has no public search API.
+npm,holiday,2026-12-14,https://registry.npmjs.org/-/v1/search?text=holiday&size=20,retrieved,20,
+npm,holidays,2026-12-14,https://registry.npmjs.org/-/v1/search?text=holidays&size=20,retrieved,20,
+npm,public holidays,2026-12-14,https://registry.npmjs.org/-/v1/search?text=public+holidays&size=20,retrieved,20,
+Maven Central,holiday,2026-12-14,https://search.maven.org/solrsearch/select?q=holiday&rows=20&wt=json,retrieved (saved JSON),11,Retrieved separately with curl; merged from raw/maven_holiday_2026-12-14.json. Original collector error: The read operation timed out
+Maven Central,holidays,2026-12-14,https://search.maven.org/solrsearch/select?q=holidays&rows=20&wt=json,retrieved (saved JSON),20,Retrieved separately with curl; merged from raw/maven_holidays_2026-12-14.json. Original collector error: The read operation timed out
+Maven Central,public holidays,2026-12-14,https://search.maven.org/solrsearch/select?q=public+holidays&rows=20&wt=json,retrieved (saved JSON),1,Retrieved separately with curl; merged from raw/maven_public_holidays_2026-12-14.json. Original collector error: The read operation timed out
+Packagist,holiday,2026-12-14,https://packagist.org/search.json?q=holiday&per_page=20,retrieved,20,
+Packagist,holidays,2026-12-14,https://packagist.org/search.json?q=holidays&per_page=20,retrieved,20,
+Packagist,public holidays,2026-12-14,https://packagist.org/search.json?q=public+holidays&per_page=20,retrieved,20,
+RubyGems,holiday,2026-12-14,https://rubygems.org/api/v1/search.json?query=holiday,retrieved,20,
+RubyGems,holidays,2026-12-14,https://rubygems.org/api/v1/search.json?query=holidays,retrieved,20,
+RubyGems,public holidays,2026-12-14,https://rubygems.org/api/v1/search.json?query=public+holidays,retrieved,16,
+crates.io,holiday,2026-12-14,https://crates.io/api/v1/crates?q=holiday&per_page=20&sort=relevance,retrieved,20,
+crates.io,holidays,2026-12-14,https://crates.io/api/v1/crates?q=holidays&per_page=20&sort=relevance,retrieved,20,
+crates.io,public holidays,2026-12-14,https://crates.io/api/v1/crates?q=public+holidays&per_page=20&sort=relevance,retrieved,20,
+NuGet,holiday,2026-12-14,https://azuresearch-usnc.nuget.org/query?q=holiday&take=20&prerelease=false&semVerLevel=2.0.0,retrieved,20,
+NuGet,holidays,2026-12-14,https://azuresearch-usnc.nuget.org/query?q=holidays&take=20&prerelease=false&semVerLevel=2.0.0,retrieved,20,
+NuGet,public holidays,2026-12-14,https://azuresearch-usnc.nuget.org/query?q=public+holidays&take=20&prerelease=false&semVerLevel=2.0.0,retrieved,20,
+Go,holiday,2026-12-14,https://pkg.go.dev/v1/search?q=holiday&limit=20,retrieved,20,
+Go,holidays,2026-12-14,https://pkg.go.dev/v1/search?q=holidays&limit=20,retrieved,20,
+Go,public holidays,2026-12-14,https://pkg.go.dev/v1/search?q=public+holidays&limit=20,retrieved,20,

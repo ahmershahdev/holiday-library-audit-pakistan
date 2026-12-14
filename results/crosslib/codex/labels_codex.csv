@@ -1,0 +1,23 @@
+library,library_label,holiday,reason
+date-holidays,Ashura,Ashura,Exact name
+date-holidays,Birthday of Muhammad (Mawlid),Eid Milad-un-Nabi,Prophet's birthday
+date-holidays,End of Ramadan (Eid al-Fitr),Eid-ul-Fitr,Names Eid al-Fitr
+date-holidays,Feast of the Sacrifice (Eid al-Adha),Eid-ul-Azha,Names Eid al-Adha
+date-holidays,Independence Day,Independence Day,Exact name
+date-holidays,Iqbal Day,Iqbal Day,Exact name
+date-holidays,Kashmir Day,Kashmir Solidarity Day,Short name for February 5 observance
+date-holidays,Labour Day,Labour Day,Exact name
+date-holidays,Pakistan Day,Pakistan Day,Exact name
+date-holidays,Quaid-e-Azam Day,Quaid-e-Azam Day,Exact name
+date-holidays,Youm-e-Takbeer,Youm-e-Takbeer,Exact name
+jollyday,Ashura,Ashura,Exact name
+jollyday,Eid ul-Adha,Eid-ul-Azha,Alternate transliteration
+jollyday,Eid ul-Fitr,Eid-ul-Fitr,Hyphenation variant
+jollyday,Independence Day,Independence Day,Exact name
+jollyday,Iqbal Day,Iqbal Day,Exact name
+jollyday,Kashmir Day,Kashmir Solidarity Day,Short name for February 5 observance
+jollyday,Labour day,Labour Day,Capitalization variant
+jollyday,Mawlid an-Nabi,Eid Milad-un-Nabi,Prophet's birthday
+jollyday,Pakistan Day,Pakistan Day,Exact name
+jollyday,Quaid-e-Azam Day,Quaid-e-Azam Day,Exact name
+jollyday,Youm-e-Takbeer,Youm-e-Takbeer,Exact name
