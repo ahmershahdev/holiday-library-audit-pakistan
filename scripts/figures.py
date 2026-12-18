@@ -55,7 +55,7 @@ for i, e in enumerate(rows):
     fixed = e["outcome"] == "fixed"
     ax.scatter(int(e["days"]), i, marker="o", s=16, facecolor=INK if fixed else "white", edgecolor=INK, linewidth=0.8)
 ax.set_yticks([])
-ax.set_xlabel("Days from official notice (or first disagreeing release) to agreement")
+ax.set_xlabel("Observed days from episode start to agreement or last observed release")
 ax.scatter([], [], marker="o", facecolor=INK, edgecolor=INK, label="Fixed")
 ax.scatter([], [], marker="o", facecolor="white", edgecolor=INK, label="Still open at last release (censored)")
 ax.legend(frameon=False, loc="upper left")

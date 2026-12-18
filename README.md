@@ -31,7 +31,8 @@ This repository mirrors dataset version 2.0, archived on Zenodo:
 **[doi:10.5281/zenodo.25199036](https://doi.org/10.5281/zenodo.25199036)** (all versions:
 [doi:10.5281/zenodo.25132997](https://doi.org/10.5281/zenodo.25132997); version 1.0, RQ1–RQ2 only:
 [doi:10.5281/zenodo.25132998](https://doi.org/10.5281/zenodo.25132998)). The accompanying paper, *When the Moon
-Decides the Holiday: An Empirical Study of Holiday Data in Open-Source Libraries*, is not yet peer reviewed.
+Decides the Holiday: An Empirical Study of Holiday Data in Open-Source Libraries*, is under peer review. The data
+and results here are unchanged from version 2.0; the only later change is a clearer x-axis label on Fig. 2.
 
 ## Main results
 
