@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below. See LICENSE.md and THIRD_PARTY_NOTICES.md for file-level licence terms."
+message: "If you use this dataset, please cite it as below. See DATA_RIGHTS.md and THIRD_PARTY_NOTICES.md for file-level licence terms."
 type: dataset
 title: "Pakistan Public Holidays 2007–2026: Official Notices and Three Open-Source Holiday Libraries"
 version: "2.0"

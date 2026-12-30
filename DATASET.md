@@ -6,7 +6,7 @@ only; version 2.0 adds the cross-library study (RQ3–RQ4), the author's human c
 RQ3 and RQ4 were added after the Python audit results were seen.
 All versions: https://doi.org/10.5281/zenodo.25132997
 **Licence:** Original data and documentation are CC BY 4.0 and original analysis code is MIT. The date-holidays data
-extract and applicable adaptations are CC BY-SA 4.0. See LICENSE.md and THIRD_PARTY_NOTICES.md for file-level terms
+extract and applicable adaptations are CC BY-SA 4.0. See [data rights](DATA_RIGHTS.md) and [upstream credits](THIRD_PARTY_NOTICES.md) for terms
 and attribution.
 **Government notices:** The deposit provides factual transcriptions, source links, archive links where available, and
 SHA-256 hashes. Government notice documents and verbatim notice bodies are excluded. Of the
@@ -16,7 +16,7 @@ records. Each hash is the SHA-256 of the retrieved source bytes, using the archi
 is available.
 
 **Linked paper:** "When the Moon Decides the Holiday: An Empirical Study of Holiday Data in Open-Source Libraries" by
-Syed Ahmer Shah, in preparation; its DOI will be added to this record's related identifiers once it is public.
+Syed Ahmer Shah. The manuscript has been submitted for peer review. The DOI above identifies the dataset.
 
 ## Research questions
 
@@ -76,7 +76,7 @@ Syed Ahmer Shah, in preparation; its DOI will be added to this record's related 
 | `paper/numbers.tex` | Every number in the paper as a LaTeX macro, written by `scripts/make_numbers.py` |
 | `protocol.md` | Comparison rules, frozen 2026-12-12 before any comparison (public copy; see its first line) |
 | `amendments.md` | Every change made after the freeze, with its date and whether results had been seen. RQ3–RQ4 were added after the Pakistan results were seen |
-| `LICENSE.md`, `THIRD_PARTY_NOTICES.md` | Licences of this deposit and upstream licences, credits and the files that carry upstream material |
+| [`DATA_RIGHTS.md`](DATA_RIGHTS.md), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | Licences of this deposit and upstream licences, credits and the files that carry upstream material |
 | `CITATION.cff` | How to cite this version |
 
 ## How to rerun
@@ -184,4 +184,4 @@ using holiday notices. The primary analysis uses releases v0.19–v0.105, which 
 
 ## How to cite
 
-Shah, Syed Ahmer (2026). Pakistan Public Holidays 2007–2026: Official Notices and Three Open-Source Holiday Libraries (Version 2.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25199036
+Syed Ahmer Shah (2026). Pakistan Public Holidays 2007–2026: Official Notices and Three Open-Source Holiday Libraries (Version 2.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25199036
