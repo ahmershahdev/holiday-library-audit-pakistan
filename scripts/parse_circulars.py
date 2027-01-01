@@ -44,7 +44,8 @@ def text_of(path):
 def dates_in(body, year):
     """Every day named in the declaring sentence: '7th & 8th January 2009', 'from 10th to 13th September, 2010',
     'February 27, 2010', 'from 29th July, 2014 to 1st August, 2014', 'July 16TH and 17TH, 2024'."""
-    s = re.sub(r"(?<=\d)\s*(?:st|nd|rd|th|TH|ST|ND|RD)\b", "", body)
+    s = " ".join(body.split())
+    s = re.sub(r"(?<=\d) ?(?:st|nd|rd|th|TH|ST|ND|RD)\b", "", s)
     s = s.replace("&", " and ").replace(",", " ")
     s = re.sub(r"\s+", " ", s)
     out = set()

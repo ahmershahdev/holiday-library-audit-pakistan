@@ -73,6 +73,9 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(dates_in("July 16TH and 17 th, 2024", 2024),
                          {date(2024, 7, 16), date(2024, 7, 17)})
 
+    def test_ordinal_suffix_after_irregular_spacing(self):
+        self.assertEqual(dates_in("17\t    th July 2024", 2024), {date(2024, 7, 17)})
+
     def test_2014_archive_matches_the_frozen_record(self):
         with (paths.RESULTS / "independent_notices.csv").open(encoding="utf8") as source:
             captures = {row["live_url"]: row["archive_url"] for row in csv.DictReader(source)}
