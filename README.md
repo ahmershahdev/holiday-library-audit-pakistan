@@ -19,6 +19,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ahmershah.dev/researches/holiday-library-audit-pakistan">Study overview</a> ·
   <a href="#reproduce">Reproduce</a> ·
   <a href="DATASET.md">Dataset guide</a> ·
   <a href="https://github.com/ahmershahdev/holiday-library-audit-pakistan/wiki">Research wiki</a> ·
@@ -153,6 +154,10 @@ and a blinded second entry with OpenAI Codex; differences were resolved from the
 > Zenodo. [10.5281/zenodo.25199036](https://doi.org/10.5281/zenodo.25199036)
 
 GitHub's **Cite this repository** button uses [`CITATION.cff`](CITATION.cff).
+Use the version DOI above for the three-library comparisons. If you use
+the original Python-only tables, cite [version 1.0](https://doi.org/10.5281/zenodo.25132998).
+The [study page](https://ahmershah.dev/researches/holiday-library-audit-pakistan)
+explains the comparison and links to both versions.
 
 ## Licences and reuse
 
@@ -181,6 +186,11 @@ for sensitive reports.
 examines another way software can change what a reader sees. It checks
 whether a document loader keeps the page label and whether a citation
 opens the right page.
+
+[Truck warning deadlines](https://github.com/ahmershahdev/truck-warning-deadlines)
+asks how much a correct prediction helps if it arrives too late. Its
+[research guide](https://github.com/ahmershahdev/truck-warning-deadlines/wiki)
+shows how a fall in complete failures can coincide with fewer advance warnings.
 
 ## Author
 
