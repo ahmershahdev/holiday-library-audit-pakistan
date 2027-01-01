@@ -7,13 +7,14 @@ class_b_confirmations.csv.
 """
 import csv
 import hashlib
-import pathlib
 import re
 import sys
 import time
 import urllib.request
 
-src, raw, out = (pathlib.Path(a) for a in sys.argv[1:4])
+from audit_paths import child, csv_path, raw_dir
+
+src, raw, out = csv_path(sys.argv[1]), raw_dir(sys.argv[2]), csv_path(sys.argv[3])
 raw.mkdir(parents=True, exist_ok=True)
 rows = [r for r in csv.DictReader(src.open(encoding="utf8")) if r["candidate_url"]]
 with out.open("w", newline="", encoding="utf8") as f:
@@ -39,7 +40,7 @@ with out.open("w", newline="", encoding="utf8") as f:
         ext = {b"%PDF": ".pdf", b"\xff\xd8\xff\xe0": ".jpg", b"\xff\xd8\xff\xe1": ".jpg", b"\x89PNG": ".png"}.get(body[:4], ".html")
         name = digest[:12] + ext if body else ""
         if body:
-            (raw / name).write_bytes(body)
+            child(raw, name).write_bytes(body)
         w.writerow([r["holiday"], url, status, kind, len(body), digest, name])
         f.flush()
         print(r["holiday"], status, kind, len(body), name, flush=True)

@@ -15,6 +15,8 @@ import time
 import urllib.parse
 import urllib.request
 
+from audit_paths import csv_path
+
 UA = {"User-Agent": "Mozilla/5.0 (research script)"}
 KEY = re.compile(r"holiday|closed|closure|bank holiday", re.I)
 
@@ -60,7 +62,7 @@ def records(page):
 
 
 def main():
-    out = sys.argv[1]
+    out = csv_path(sys.argv[1])
     rows = []
     for y in range(2007, 2027):
         seen, off, total = set(), 0, 0

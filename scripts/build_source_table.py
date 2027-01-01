@@ -34,7 +34,6 @@ CORRECTIONS = {
     (2025, 13): dict(dates="2025-06-06;2025-06-07;2025-06-08;2025-06-09", why="Range 'June 06 to June 09' cut short by parser"),
     (2023, 11): dict(status="superseded", why="Replaced by BPRD CL 12/2023 (28-30 June) enclosing the government notification"),
     (2014, 30): dict(cls="A", holiday="Eid-ul-Azha", occasion_type="lunar", dates="2014-10-06;2014-10-07;2014-10-08",
-                     archive="http://web.archive.org/web/20180224025157/http://www.sbp.org.pk:80/bprd/2014/CL30.htm",
                      sha="af54ae692614", why="Fetched and read individually"),
     (2014, 32): dict(cls="A", holiday="Ashura", occasion_type="lunar", dates="2014-11-03;2014-11-04",
                      sha="46cab4e2fe68", why="Fetched and read individually; same circular as the cited copy"),

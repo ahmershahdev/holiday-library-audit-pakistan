@@ -19,12 +19,13 @@ Rule for holiday-years with several records: see official_sets() (amended 2026-1
 import collections
 import csv
 import datetime as dt
-import pathlib
 import re
 import sys
 import unicodedata
 
 from packaging.version import Version
+
+from audit_paths import child, csv_path, results_dir
 
 PRIMARY_LAST = Version("0.105")
 # Pakistan Standard Time is UTC+5 with no daylight saving since 2009; every release in scope is from 2022 onward.
@@ -38,7 +39,8 @@ def norm(label):
 
 
 def load(path):
-    return list(csv.DictReader(open(path, encoding="utf8")))
+    with path.open(encoding="utf8") as source:
+        return list(csv.DictReader(source))
 
 
 def official_sets(rows):
@@ -64,8 +66,8 @@ def official_sets(rows):
 
 
 def main():
-    src, lib, rel, lmap, outdir = sys.argv[1:6]
-    outdir = pathlib.Path(outdir)
+    src, lib, rel, lmap = map(csv_path, sys.argv[1:5])
+    outdir = results_dir(sys.argv[5])
     outdir.mkdir(parents=True, exist_ok=True)
     official = official_sets(load(src))
     mapping = {norm(r["library_label"]): r["holiday"] for r in load(lmap)}
@@ -104,7 +106,7 @@ def main():
                 "correct": len(O & L), "missing": len(O - L), "extra": len(L - O), "union": len(O | L),
                 "exact": O == L, "wrong_date": bool(O - L) and bool(L - O),
             })
-    with open(outdir / "pairs.csv", "w", newline="", encoding="utf8") as f:
+    with open(child(outdir, "pairs.csv"), "w", newline="", encoding="utf8") as f:
         w = csv.DictWriter(f, fieldnames=list(pairs[0]) if pairs else ["empty"])
         w.writeheader()
         w.writerows(pairs)
@@ -119,7 +121,7 @@ def main():
             c["wrong_date"] += p["wrong_date"]
             for k in ("correct", "missing", "extra", "union"):
                 c[k] += p[k]
-    with open(outdir / "accuracy.csv", "w", newline="", encoding="utf8") as f:
+    with open(child(outdir, "accuracy.csv"), "w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["analysis", "group", "value", "holiday_years", "exact", "exact_pct", "wrong_date",
                     "correct_days", "missing_days", "extra_days", "union_days", "day_agreement_pct"])
@@ -158,13 +160,13 @@ def main():
             d = dt.date.fromisoformat(last["release_date_pkt"])
             episodes.append([analysis, hol, year, open_ep["start"], open_ep["start_reason"], open_ep["start_version"],
                              last["version"], d, (d - open_ep["start"]).days, "censored"])
-    with open(outdir / "episodes.csv", "w", newline="", encoding="utf8") as f:
+    with open(child(outdir, "episodes.csv"), "w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["analysis", "holiday", "year", "start_pkt", "start_reason", "start_version", "end_version",
                     "end_pkt", "days", "outcome"])
         w.writerows(episodes)
 
-    with open(outdir / "unresolved_labels.csv", "w", newline="", encoding="utf8") as f:
+    with open(child(outdir, "unresolved_labels.csv"), "w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["library_label", "rows"])
         w.writerows(sorted(unresolved.items()))

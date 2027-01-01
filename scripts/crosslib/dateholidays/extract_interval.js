@@ -15,6 +15,11 @@ function localDate(milliseconds, timeZone) {
     .toZonedDateTimeISO(timeZone).toPlainDate();
 }
 
+function compareRows(a, b) {
+  if (a === b) return 0;
+  return a < b ? -1 : 1;
+}
+
 function csvRow(fields) {
   return fields.map(field => {
     const value = String(field);
@@ -47,5 +52,5 @@ for (const country of countries) {
       }
     }
   }
-  for (const row of [...rows].sort()) console.log(row);
+  for (const row of [...rows].sort(compareRows)) console.log(row);
 }

@@ -11,6 +11,8 @@ import csv
 import re
 import sys
 
+from audit_paths import csv_path
+
 PROPOSE = [
     (r"kashmir", "Kashmir Solidarity Day"),
     (r"pakistan day", "Pakistan Day"),
@@ -29,7 +31,7 @@ PROPOSE = [
     (r"takbeer", "Youm-e-Takbeer"),
 ]
 
-lib, out = sys.argv[1:3]
+lib, out = map(csv_path, sys.argv[1:3])
 versions = collections.defaultdict(set)
 for r in csv.DictReader(open(lib, encoding="utf8")):
     versions[r["label"]].add(r["version"])

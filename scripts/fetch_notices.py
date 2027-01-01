@@ -12,7 +12,9 @@ import sys
 import time
 import urllib.request
 
-repo, raw, out = (pathlib.Path(a) for a in sys.argv[1:4])
+from audit_paths import child, csv_path, raw_dir
+
+repo, raw, out = pathlib.Path(sys.argv[1]), raw_dir(sys.argv[2]), csv_path(sys.argv[3])
 raw.mkdir(parents=True, exist_ok=True)
 text = (repo / "holidays" / "countries" / "pakistan.py").read_text(encoding="utf8")
 urls = {u.rstrip(")>.,") for u in re.findall(r"https?://[^\s\"]+", text)}
@@ -41,7 +43,7 @@ with out.open("w", newline="", encoding="utf8") as f:
         name, hit = "", ""
         if body:
             name = digest[:12] + (".pdf" if body[:4] == b"%PDF" else ".html")
-            (raw / name).write_bytes(body)
+            child(raw, name).write_bytes(body)
             if name.endswith(".html"):
                 plain = html.unescape(re.sub(r"<[^>]+>", " ", body.decode("utf8", "replace")))
                 hit = bool(re.search(r"holiday|closed", plain, re.I))
