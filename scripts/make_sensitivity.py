@@ -11,17 +11,18 @@ S2 (protocol v1, class B rule): add otherwise eligible unconfirmed class B circu
 Usage: python make_sensitivity.py results/notice_dates.csv OUT_DIR
 """
 import csv
-import pathlib
 import sys
 
-src, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+from audit_paths import child, csv_path, results_dir
+
+src, out = csv_path(sys.argv[1]), results_dir(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 rows = list(csv.DictReader(open(src, encoding="utf8")))
 cols = list(rows[0].keys())
 
 
 def write(name, rs):
-    with open(out / name, "w", newline="", encoding="utf8") as f:
+    with open(child(out, name), "w", newline="", encoding="utf8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         w.writerows(rs)

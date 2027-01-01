@@ -1,6 +1,6 @@
 """Install each stable `holidays` release in scope and record its Pakistan holidays for 2007-2026.
 
-Usage: python extract_releases.py WORK_DIR OUT_DIR [VERSION ...]
+Usage: python extract_releases.py data/envs OUT_DIR [VERSION ...]
 
 Follows protocol v1, "Releases": stable PyPI releases v0.19 to v0.110 inclusive, one isolated install per release,
 default national calendar, no subdivision, default observed behaviour, original labels kept.
@@ -14,12 +14,13 @@ approved and its SHA-256 recorded (protocol v1, "Before running the comparison")
 """
 import csv
 import json
-import pathlib
 import subprocess
 import sys
 import urllib.request
 
 from packaging.version import Version
+
+from audit_paths import ROOT, child, results_dir, within
 
 PY = "3.12"  # old releases predate Python 3.14; 3.12 is the newest interpreter installed here that they all target
 YEARS = range(2007, 2027)
@@ -59,7 +60,10 @@ def releases():
 
 
 def main():
-    work, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+    work = ROOT / "data" / "envs"
+    if within(sys.argv[1], work) != work:
+        raise ValueError("Release environments must use data/envs")
+    out = results_dir(sys.argv[2])
     only = set(sys.argv[3:])
     work.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
@@ -67,14 +71,17 @@ def main():
     for _, v, first, fname, sha in releases():
         if only and v not in only:
             continue
-        env = work / f"v{v}"
+        env = child(work, f"v{v}")
         status, py, deps = "ok", "", ""
         try:
-            if not env.exists():
-                subprocess.run(["uv", "venv", "--python", PY, "--quiet", str(env)], check=True)
-                subprocess.run(["uv", "pip", "install", "--quiet", "--python", str(env / "Scripts" / "python.exe"),
+            create = not env.exists()
+            if create:
+                subprocess.run(["uv", "venv", "--python", PY, "--quiet", "--", str(env)], check=True)
+            interpreter = child(child(env, "Scripts"), "python.exe")
+            if create:
+                subprocess.run(["uv", "pip", "install", "--quiet", "--python", str(interpreter),
                                 f"holidays=={v}"], check=True, capture_output=True, text=True)
-            res = subprocess.run([str(env / "Scripts" / "python.exe"), "-I", "-c", DUMP],
+            res = subprocess.run([str(interpreter), "-I", "-c", DUMP],
                                  capture_output=True, text=True, timeout=300)
             if res.returncode:
                 status = "extract_failed: " + res.stderr.strip().splitlines()[-1][:200]
@@ -86,11 +93,11 @@ def main():
             status = "install_failed: " + ((e.stderr or "").strip().splitlines() or [""])[-1][:200]
         rel_rows.append([v, first, fname, sha, py, deps, status])
         print(v, status if status != "ok" else "ok", flush=True)
-    with (out / "releases.csv").open("w", newline="", encoding="utf8") as f:
+    with child(out, "releases.csv").open("w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["version", "first_upload_utc", "artifact", "artifact_sha256", "python", "dependencies", "status"])
         w.writerows(rel_rows)
-    with (out / "library_holidays.csv").open("w", newline="", encoding="utf8") as f:
+    with child(out, "library_holidays.csv").open("w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["version", "year", "date", "label"])
         w.writerows(hol_rows)

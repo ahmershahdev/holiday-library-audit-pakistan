@@ -8,9 +8,10 @@ it against the proposed fields; rows the parser cannot settle are marked `needs_
 import csv
 import datetime as dt
 import html
-import pathlib
 import re
 import sys
+
+from audit_paths import child, csv_path, raw_dir
 
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                        "september", "october", "november", "december"], 1)}
@@ -43,7 +44,7 @@ def text_of(path):
 def dates_in(body, year):
     """Every day named in the declaring sentence: '7th & 8th January 2009', 'from 10th to 13th September, 2010',
     'February 27, 2010', 'from 29th July, 2014 to 1st August, 2014', 'July 16TH and 17TH, 2024'."""
-    s = re.sub(r"(\d+)\s*(st|nd|rd|th|TH|ST|ND|RD)\b", r"\1", body)
+    s = re.sub(r"(?<=\d)\s*(?:st|nd|rd|th|TH|ST|ND|RD)\b", "", body)
     s = s.replace("&", " and ").replace(",", " ")
     s = re.sub(r"\s+", " ", s)
     out = set()
@@ -73,14 +74,14 @@ def dates_in(body, year):
 
 
 def main():
-    src, raw, out = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3]
+    src, raw, out = csv_path(sys.argv[1]), raw_dir(sys.argv[2]), csv_path(sys.argv[3])
     rows = []
     for r in csv.DictReader(open(src, encoding="utf8")):
         if not r["live_sha256"]:
             rows.append([r["year"], r["number"], r["date"], "", "", "", "", "needs_review: not fetched", r["live_url"],
                          r["archive_url"], "", ""])
             continue
-        body = text_of(raw / (r["live_sha256"][:12] + ".html"))
+        body = text_of(child(raw, r["live_sha256"][:12] + ".html"))
         low = body.lower()
         decl = re.search(r"(will )?remain closed.{0,320}", body, re.I)
         sentence = decl.group(0) if decl else body[:320]

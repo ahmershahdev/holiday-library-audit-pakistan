@@ -11,12 +11,13 @@ import gzip
 import hashlib
 import html
 import json
-import pathlib
 import re
 import sys
 import time
 import urllib.parse
 import urllib.request
+
+from audit_paths import child, csv_path, raw_dir
 
 UA = {"User-Agent": "Mozilla/5.0 (research script)", "Accept-Encoding": "identity"}
 
@@ -49,7 +50,7 @@ def text_of(b):
 
 
 def main():
-    hits, raw, out = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3]
+    hits, raw, out = csv_path(sys.argv[1]), raw_dir(sys.argv[2]), csv_path(sys.argv[3])
     raw.mkdir(parents=True, exist_ok=True)
     rows = []
     for h in csv.DictReader(open(hits, encoding="utf8")):
@@ -60,7 +61,7 @@ def main():
         b = get(h["url"])
         sha = hashlib.sha256(b).hexdigest() if b else ""
         if b:
-            (raw / (sha[:12] + ".html")).write_bytes(b)
+            child(raw, sha[:12] + ".html").write_bytes(b)
         t = text_of(b) if b else ""
         s = re.search(r"(remain closed|closed|holiday).{0,380}", t[t.find("Dear"):] if "Dear" in t else t, re.I)
         arch = closest(h["url"])

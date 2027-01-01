@@ -1,6 +1,7 @@
 """Build the blind re-entry package for the second checker (protocol v1, "Ground truth"; amendment 2026-12-12).
 
 Usage: python make_recheck.py SOURCE_CSV PACKAGE_DIR [SEED]
+Choose a new directory under data/packages/ to protect existing forms.
 
 Draws a seeded random 20% of notice records (rounded up), copies only their source documents into PACKAGE_DIR under
 neutral names, and writes an empty entry form plus the entry rules. Nothing from SOURCE_CSV except the document file and
@@ -9,10 +10,11 @@ package.
 """
 import csv
 import math
-import pathlib
 import random
 import shutil
 import sys
+
+from audit_paths import PACKAGES, ROOT, child, csv_path, raw_dir, within
 
 RULES = """# Entry rules (read fully before starting)
 
@@ -41,10 +43,12 @@ When done, save `form.csv` in place (UTF-8, same columns) and write one line in 
 
 
 def main():
-    src, pkg = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+    src = csv_path(sys.argv[1])
+    pkg = within(sys.argv[2], *PACKAGES)
     seed = int(sys.argv[3]) if len(sys.argv) > 3 else 20261212
-    rows = [r for r in csv.DictReader(open(src, encoding="utf8"))
-            if r["status"] in ("eligible", "unknown", "superseded", "excluded_scope")]  # records with entered dates
+    with src.open(encoding="utf8") as source:
+        rows = [r for r in csv.DictReader(source)
+                if r["status"] in ("eligible", "unknown", "superseded", "excluded_scope")]
     docs = {}
     for r in rows:  # one document can hold several records; sample documents' records together by record id
         docs.setdefault(r["record"], r)
@@ -52,7 +56,8 @@ def main():
     mode = sys.argv[4] if len(sys.argv) > 4 else "sample20"
     keyname = "recheck_key.csv"
     if mode == "rest":  # every record not in the 20% sample (full AI re-check, added 2026-12-12)
-        done = {r[1] for r in csv.reader(open(src.parent / "recheck_key.csv", encoding="utf8"))}
+        with child(src.parent, "recheck_key.csv").open(encoding="utf8") as previous:
+            done = {r[1] for r in csv.reader(previous)}
         sample = [i for i in ids if i not in done]
         k, keyname = len(sample), "recheck_key_rest.csv"
     elif mode.startswith("human"):  # small seeded sample for a human checker, e.g. human25
@@ -62,15 +67,12 @@ def main():
     else:
         k = math.ceil(0.2 * len(ids))
         sample = sorted(random.Random(seed).sample(ids, k))
-    if pkg.exists():
-        shutil.rmtree(pkg)
-    (pkg / "docs").mkdir(parents=True)
+    pkg.mkdir(parents=True, exist_ok=False)
+    (pkg / "docs").mkdir()
     key, form = [], []
     for n, rid in enumerate(sample, 1):
         r = docs[rid]
-        path = pathlib.Path(r["local_file"])
-        if not path.is_absolute():
-            path = pathlib.Path(__file__).resolve().parent.parent / path
+        path = raw_dir(ROOT / r["local_file"])
         pid = f"D{n:03d}"
         name = pid + path.suffix
         shutil.copyfile(path, pkg / "docs" / name)
@@ -82,7 +84,7 @@ def main():
                     "class", "scope", "notes"])
         w.writerows(form)
     (pkg / "RULES.md").write_text(RULES, encoding="utf8")
-    with open(src.parent / keyname, "w", newline="", encoding="utf8") as f:
+    with open(child(src.parent, keyname), "w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["doc_id", "record", "local_file"])
         w.writerows(key)

@@ -10,15 +10,14 @@ and writes results/recheck_scores_human.csv plus a one-line summary. Written on 
 Date fields are compared as sets of YYYY-MM-DD days; holiday, issue date and class as given.
 """
 import csv
-import pathlib
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-R = ROOT / "results"
+from audit_paths import RESULTS, ROOT, csv_path
 
 
 def rows(p):
-    return list(csv.DictReader(open(p, encoding="utf8")))
+    with p.open(encoding="utf8") as source:
+        return list(csv.DictReader(source))
 
 
 def days(s):
@@ -26,19 +25,19 @@ def days(s):
 
 
 def main():
-    form = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "human_check_package" / "form.csv"
+    form = csv_path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "human_check_package" / "form.csv")
     human = {r["doc_id"]: r for r in rows(form)}
-    key = rows(R / "recheck_key_human.csv")
+    key = rows(RESULTS / "recheck_key_human.csv")
     final = {}
-    for r in rows(R / "notice_dates.csv"):
+    for r in rows(RESULTS / "notice_dates.csv"):
         final.setdefault(r["record"], r)
     # Codex entries keyed by record, via the two blinded Codex runs
     codex = {}
     for kname, fname in (("recheck_key.csv", "recheck_codex_form.csv"),
                          ("recheck_key_rest.csv", "recheck_codex_form_rest.csv")):
-        if (R / kname).exists() and (R / fname).exists():
-            cf = {r["doc_id"]: r for r in rows(R / fname)}
-            for k in rows(R / kname):
+        if (RESULTS / kname).exists() and (RESULTS / fname).exists():
+            cf = {r["doc_id"]: r for r in rows(RESULTS / fname)}
+            for k in rows(RESULTS / kname):
                 if k["doc_id"] in cf:
                     codex[k["record"]] = cf[k["doc_id"]]
     out, n_filled, agree_final, agree_codex = [], 0, 0, 0
@@ -63,7 +62,7 @@ def main():
             "class_agree": (h.get("class", "").strip().upper() == f["class"].upper()) if h.get("class") else "",
             "notes_human": h.get("notes", ""),
         })
-    with open(R / "recheck_scores_human.csv", "w", newline="", encoding="utf8") as fh:
+    with open(RESULTS / "recheck_scores_human.csv", "w", newline="", encoding="utf8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(out[0]))
         w.writeheader()
         w.writerows(out)

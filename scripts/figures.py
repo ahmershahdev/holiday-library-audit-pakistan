@@ -8,8 +8,9 @@ fig2_time_to_fix.pdf  duration of each disagreement episode in days; fixed (fill
 import collections
 import csv
 import datetime as dt
-import pathlib
 import sys
+
+from audit_paths import FIGURES, child, results_dir, within
 
 import matplotlib
 
@@ -21,11 +22,11 @@ plt.rcParams.update({"font.size": 9, "axes.edgecolor": MUTED, "axes.labelcolor":
                      "ytick.color": MUTED, "axes.spines.top": False, "axes.spines.right": False,
                      "pdf.fonttype": 42})
 
-src, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+src, out = results_dir(sys.argv[1]), within(sys.argv[2], FIGURES)
 out.mkdir(parents=True, exist_ok=True)
 
 per = collections.defaultdict(lambda: [0, 0, None, None])
-for p in csv.DictReader(open(src / "pairs.csv", encoding="utf8")):
+for p in csv.DictReader(open(child(src, "pairs.csv"), encoding="utf8")):
     s = per[p["version"]]
     s[0] += 1
     s[1] += p["exact"] == "True"
@@ -46,9 +47,9 @@ ax.set_xlabel("Release date")
 ax.grid(axis="y", color=GRID, linewidth=0.6)
 ax.legend(frameon=False, loc="lower right")
 fig.tight_layout()
-fig.savefig(out / "fig1_agreement.pdf", metadata={"CreationDate": None})
+fig.savefig(child(out, "fig1_agreement.pdf"), metadata={"CreationDate": None})
 
-eps = [e for e in csv.DictReader(open(src / "episodes.csv", encoding="utf8")) if e["analysis"] == "primary"]
+eps = [e for e in csv.DictReader(open(child(src, "episodes.csv"), encoding="utf8")) if e["analysis"] == "primary"]
 fig, ax = plt.subplots(figsize=(6.0, 2.2))
 rows = sorted(eps, key=lambda e: int(e["days"]))
 for i, e in enumerate(rows):
@@ -61,5 +62,5 @@ ax.scatter([], [], marker="o", facecolor="white", edgecolor=INK, label="Still op
 ax.legend(frameon=False, loc="upper left")
 ax.grid(axis="x", color=GRID, linewidth=0.6)
 fig.tight_layout()
-fig.savefig(out / "fig2_time_to_fix.pdf", metadata={"CreationDate": None})
+fig.savefig(child(out, "fig2_time_to_fix.pdf"), metadata={"CreationDate": None})
 print(f"figures written to {out}")

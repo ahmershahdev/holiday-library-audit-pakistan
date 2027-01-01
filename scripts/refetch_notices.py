@@ -15,7 +15,9 @@ import sys
 import time
 import urllib.request
 
-src, raw, out = (pathlib.Path(a) for a in sys.argv[1:4])
+from audit_paths import child, csv_path, raw_dir
+
+src, raw, out = csv_path(sys.argv[1]), raw_dir(sys.argv[2]), csv_path(sys.argv[3])
 raw.mkdir(parents=True, exist_ok=True)
 rows = list(csv.DictReader(src.open(encoding="utf8")))
 with out.open("w", newline="", encoding="utf8") as f:
@@ -24,7 +26,7 @@ with out.open("w", newline="", encoding="utf8") as f:
     for r in rows:
         url, want = r["url"], r["sha256"]
         name = r["raw_file"] or (want[:12] + ".bin")
-        path = raw / name
+        path = child(raw, name)
         body = path.read_bytes() if path.exists() else b""
         if hashlib.sha256(body).hexdigest() != want:
             body = b""
@@ -54,7 +56,8 @@ with out.open("w", newline="", encoding="utf8") as f:
         oname = ""
         if ob:
             oname = osha[:12] + pathlib.Path(name).suffix
-            (raw / "original").mkdir(exist_ok=True)
-            (raw / "original" / oname).write_bytes(ob)
+            original = child(raw, "original")
+            original.mkdir(exist_ok=True)
+            child(original, oname).write_bytes(ob)
         w.writerow([url, want, got, got == want, name, orig, osha, oname])
         print(("ok  " if got == want else "DIFF") + " " + url[-70:], flush=True)

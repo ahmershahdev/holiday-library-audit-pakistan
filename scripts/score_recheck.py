@@ -8,7 +8,9 @@ written to OUT_CSV for adjudication from the source document.
 import csv
 import sys
 
-src, keyf, formf, out = sys.argv[1:5]
+from audit_paths import csv_path
+
+src, keyf, formf, out = map(csv_path, sys.argv[1:5])
 allrows = list(csv.DictReader(open(src, encoding="utf8")))
 first = {r["record"]: r for r in allrows}
 by_doc = {}
